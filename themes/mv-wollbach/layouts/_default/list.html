@@ -1,14 +1,4 @@
-<!DOCTYPE html>
-<html lang="de">
-{{- /* Render the content first: its shortcodes register their assets (require-assets.html) before header.html. */ -}}
-{{- $content := .Content -}}
-{{- partial "header.html" . -}}
-<body itemscope itemtype="http://schema.org/{{- .Page.Params.schemaorg | default "WebPage" -}}">
-{{- partial "navigation.html" . -}}
-<main class="content" itemprop="mainContentOfPage">
-  {{ $content }}
+{{ define "main" }}
+  {{ .Content }}
   {{- partial "mail-popup.html" . -}}
-</main>
-{{- partial "footer.html" . -}}
-</body>
-</html>
+{{ end }}

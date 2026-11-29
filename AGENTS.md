@@ -224,7 +224,7 @@ A shortcode that needs styles or scripts loads them itself, so pages using it ne
 {{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/termine.scss") "js" (slice "ts/termine.ts")) -}}
 ```
 `header.html`/`footer.html` render the page's `customCss`/`customJs` first, then the required assets, each once
-(`page-assets.html`). This works because `single.html`/`list.html` render `.Content` before `header.html`.
+(`page-assets.html`). This works because `baseof.html` renders `.Content` before `header.html`; `single.html` and `list.html` only define its `main` block.
 A missing asset fails the build. `customCss`/`customJs` are for page-only assets (homepage, blog posts, search).
 
 ### Adding Images

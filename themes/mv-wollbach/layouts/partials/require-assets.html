@@ -1,4 +1,4 @@
-{{- /* Called by a shortcode to load its own styles and scripts: (dict "page" .Page "css" (slice …) "js" (slice …)). header.html and footer.html render them once per page; templates render .Content before header.html so the shortcodes have run. */ -}}
+{{- /* Called by a shortcode to load its own styles and scripts: (dict "page" .Page "css" (slice …) "js" (slice …)). header.html and footer.html render them once per page; baseof.html renders .Content before header.html so the shortcodes have run. */ -}}
 {{- range $kind := slice "css" "js" -}}
   {{- range index $ $kind -}}
     {{- if not (resources.Get .) -}}
