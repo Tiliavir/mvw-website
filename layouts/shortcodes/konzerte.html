@@ -2,22 +2,19 @@
 {{ with (.Page.Resources.GetMatch "konzerte.json" | transform.Unmarshal).konzerte }}
 
 {{ $entries := slice }}
+{{ $events := slice }}
 {{ range . }}
+  {{ $concert := partial "konzerte/concert.html" . }}
   {{ $entries = $entries | append (dict
-    "year" (time (index .location.dates 0)).Year
-    "keywords" (cond (isset . "category") (slice .category) slice)
+    "year" $concert.year
+    "keywords" $concert.keywords
     "class" "konzert"
-    "html" (partial "konzerte/entry.html" .)
+    "html" (partial "konzerte/entry.html" $concert)
   ) }}
+  {{ $events = $events | append (partial "konzerte/jsonld.html" (dict "concert" $concert "url" (printf "%s#%d" $.Page.Permalink $concert.year))) }}
 {{ end }}
 
 {{ partial "year-archive.html" (dict "page" $.Page "entries" $entries "selector" true) }}
-
-{{ $events := slice }}
-{{ range . }}
-  {{ $year := (time (index .location.dates 0)).Year }}
-  {{ $events = $events | append (partial "concert-jsonld.html" (dict "concert" . "url" (printf "%s#%d" $.Page.Permalink $year))) }}
-{{ end }}
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $events | jsonify | safeJS }}</script>
 
 {{ end }}

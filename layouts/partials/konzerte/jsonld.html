@@ -1,8 +1,8 @@
+{{- /* schema.org MusicEvent of one concert normalised by konzerte/concert.html: (dict "concert" … "url" …). */ -}}
 {{- $concert := .concert -}}
-{{- $dates := $concert.location.dates -}}
+{{- $dates := $concert.dateStrings -}}
 {{- $performers := slice -}}
 {{- $works := slice -}}
-{{- $soloists := slice -}}
 
 {{- range $concert.parts -}}
   {{- $group := dict "@type" "MusicGroup" "name" .orchestraOrEnsemble -}}
@@ -35,17 +35,16 @@
       {{- $movements := slice -}}
       {{- range . -}}
         {{- $movements = $movements | append (dict "@type" "MusicComposition" "name" .title) -}}
-        {{- range .soloists -}}
-          {{- $soloists = $soloists | append (dict "@type" "Role" "roleName" .part "performer" (dict "@type" "Person" "name" .name)) -}}
-        {{- end -}}
       {{- end -}}
       {{- $work = merge $work (dict "includedComposition" $movements) -}}
     {{- end -}}
-    {{- range .soloists -}}
-      {{- $soloists = $soloists | append (dict "@type" "Role" "roleName" .part "performer" (dict "@type" "Person" "name" .name)) -}}
-    {{- end -}}
     {{- $works = $works | append $work -}}
   {{- end -}}
+{{- end -}}
+
+{{- $soloists := slice -}}
+{{- range $concert.soloists -}}
+  {{- $soloists = $soloists | append (dict "@type" "Role" "roleName" .part "performer" (dict "@type" "Person" "name" .name)) -}}
 {{- end -}}
 
 {{- $description := $concert.category -}}
@@ -55,11 +54,11 @@
 
 {{- $event := dict
   "@type" "MusicEvent"
-  "name" (default $concert.category $concert.title)
+  "name" $concert.name
   "description" $description
   "url" .url
   "startDate" (index $dates 0)
-  "location" (dict "@type" "Place" "name" $concert.location.location)
+  "location" (dict "@type" "Place" "name" $concert.location)
   "performer" ($performers | append $soloists)
   "workPerformed" $works
 -}}
@@ -67,7 +66,7 @@
 {{- if gt (len $dates) 1 -}}
   {{- $subEvents := slice -}}
   {{- range $dates -}}
-    {{- $subEvents = $subEvents | append (dict "@type" "MusicEvent" "name" (default $concert.category $concert.title) "startDate" .) -}}
+    {{- $subEvents = $subEvents | append (dict "@type" "MusicEvent" "name" $concert.name "startDate" .) -}}
   {{- end -}}
   {{- $event = merge $event (dict "endDate" (index $dates (sub (len $dates) 1)) "subEvent" $subEvents) -}}
 {{- end -}}

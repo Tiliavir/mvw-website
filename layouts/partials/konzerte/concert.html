@@ -1,0 +1,30 @@
+{{- /* One concert from konzerte.json, normalised once for the page (konzerte/entry.html) and JSON-LD (konzerte/jsonld.html): name, category, keywords (the category), subtitle, location, dates (parsed), dateStrings, year, parts as in the data, soloists of all pieces and movements in program order. */ -}}
+{{- $dates := slice -}}
+{{- range .location.dates -}}
+  {{- $dates = $dates | append (time .) -}}
+{{- end -}}
+{{- $keywords := slice -}}
+{{- with .category -}}
+  {{- $keywords = $keywords | append . -}}
+{{- end -}}
+{{- $soloists := slice -}}
+{{- range .parts -}}
+  {{- range .program -}}
+    {{- range .parts -}}
+      {{- $soloists = $soloists | append (.soloists | default slice) -}}
+    {{- end -}}
+    {{- $soloists = $soloists | append (.soloists | default slice) -}}
+  {{- end -}}
+{{- end -}}
+{{- return dict
+  "name" (default .category .title)
+  "category" .category
+  "keywords" $keywords
+  "subtitle" .subtitle
+  "location" .location.location
+  "dates" $dates
+  "dateStrings" .location.dates
+  "year" (index $dates 0).Year
+  "parts" .parts
+  "soloists" $soloists
+-}}

@@ -1,18 +1,17 @@
-{{- /* Markup of one concert in the Konzerte year archive. */ -}}
-{{ partial "year-archive/keywords.html" (dict "keywords" (cond (isset . "category") (slice .category) slice) "visible" false) }}
+{{- /* Markup of one concert (normalised by konzerte/concert.html) in the Konzerte year archive. */ -}}
+{{ partial "year-archive/keywords.html" (dict "keywords" .keywords "visible" false) }}
 
-<h2 class="title">{{ default .category .title }}
+<h2 class="title">{{ .name }}
   {{ if .subtitle }}
     <small>{{ .subtitle }}</small>
   {{ end }}
 </h2>
 
-<span class="location">{{ .location.location }}</span>
+<span class="location">{{ .location }}</span>
 
 <ul class="dates">
-  {{- range .location.dates -}}
-    {{- $date := (time .) -}}
-    <li>{{ $date.Day }}. {{ index hugo.Data.monate (printf "%d" $date.Month) }} {{ $date.Year }}</li>
+  {{- range .dates -}}
+    <li>{{ .Day }}. {{ index hugo.Data.monate (printf "%d" .Month) }} {{ .Year }}</li>
   {{- end -}}
 </ul>
 
@@ -49,16 +48,7 @@
                   {{ end }}
                 </ul>
               {{ end }}
-              {{ with .soloists }}
-                <ul class="soloists">
-                  {{ range . }}
-                    <li>
-                      <span class="part">{{ .part }}</span>
-                      <span class="name">{{ .name }}</span>
-                    </li>
-                  {{ end }}
-                </ul>
-              {{ end }}
+              {{ partial "konzerte/soloists.html" .soloists }}
               {{ with .parts }}
                 <ul class="parts">
                   {{ range . }}
@@ -69,16 +59,7 @@
                           <small>{{ . }}</small>
                         {{ end }}
                       </h5>
-                      {{ with .soloists }}
-                        <ul class="soloists">
-                          {{ range .}}
-                            <li>
-                              <span class="part">{{ .part }}</span>
-                              <span class="name">{{ .name }}</span>
-                            </li>
-                          {{ end }}
-                        </ul>
-                      {{ end }}
+                      {{ partial "konzerte/soloists.html" .soloists }}
                     </li>
                   {{ end }}
                 </ul>

@@ -1,0 +1,11 @@
+{{- /* Soloist list of a piece or movement. */ -}}
+{{ with . }}
+  <ul class="soloists">
+    {{ range . }}
+      <li>
+        <span class="part">{{ .part }}</span>
+        <span class="name">{{ .name }}</span>
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

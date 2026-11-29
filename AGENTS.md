@@ -235,6 +235,8 @@ Konzerte and Rückblick are year archives: `partials/year-archive.html` takes en
 `class`, rendered `html`) and owns grouping, tabs, newest year active, keyword filter, styles
 (`scss/year-archive.scss`) and script (`ts/year-archive.ts`). An entry renders its keyword buttons with
 `year-archive/keywords.html`; the page's own partial (`konzerte/entry.html`, `rueckblick/entry.html`) renders the rest.
+Konzerte normalise each concert once in `konzerte/concert.html` (name, parsed dates, year, keywords, all soloists);
+`konzerte/entry.html` and `konzerte/jsonld.html` (schema.org) only render that.
 
 ### Adding Images
 Optimize images before adding to the site:
