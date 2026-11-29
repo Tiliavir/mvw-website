@@ -1,0 +1,10 @@
+{{- /* Styles or scripts of a page (kind "css" or "js"): front matter customCss/customJs first, then what its shortcodes required (require-assets.html), each once. */ -}}
+{{- $param := cond (eq .kind "css") "customcss" "customjs" -}}
+{{- $list := (index .page.Params $param) | default slice -}}
+{{- $list = $list | append ((.page.Store.Get .kind) | default slice) -}}
+{{- range $list -}}
+  {{- if not (resources.Get .) -}}
+    {{- errorf "%s: asset %q not found" $.page.RelPermalink . -}}
+  {{- end -}}
+{{- end -}}
+{{- return uniq $list -}}

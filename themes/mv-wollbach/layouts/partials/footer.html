@@ -46,7 +46,7 @@
   {{ end }}
 
   <script>
-  {{ range .Page.Params.CustomJs -}}
+  {{ range partial "page-assets.html" (dict "page" .Page "kind" "js") -}}
     {{ with resources.Get . | js.Build | minify }}
       {{ .Content | safeJS }}
     {{ end }}

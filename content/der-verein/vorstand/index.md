@@ -6,8 +6,6 @@ menu:
   main:
     parent: der-verein
     weight: 200
-customCss:
-  - scss/vorstand.scss
 ---
 
 {{< vorstand >}}

@@ -1,0 +1,13 @@
+{{- /* Called by a shortcode to load its own styles and scripts: (dict "page" .Page "css" (slice …) "js" (slice …)). header.html and footer.html render them once per page; templates render .Content before header.html so the shortcodes have run. */ -}}
+{{- range .css -}}
+  {{- if not (resources.Get .) -}}
+    {{- errorf "require-assets: stylesheet %q not found" . -}}
+  {{- end -}}
+  {{- $.page.Store.Add "css" (slice .) -}}
+{{- end -}}
+{{- range .js -}}
+  {{- if not (resources.Get .) -}}
+    {{- errorf "require-assets: script %q not found" . -}}
+  {{- end -}}
+  {{- $.page.Store.Add "js" (slice .) -}}
+{{- end -}}
