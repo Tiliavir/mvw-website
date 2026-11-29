@@ -6,10 +6,6 @@ menu:
   main:
     parent: das-orchester
     weight: 300
-customJs:
-  - ts/filter.ts
-customCss:
-  - scss/konzerte.scss
 ---
 
 {{< konzerte >}}

@@ -1,3 +1,4 @@
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/register.scss") "js" (slice "ts/register.ts")) -}}
 {{- with hugo.Data.register.mitglieder -}}
 
 {{ $register := . }}

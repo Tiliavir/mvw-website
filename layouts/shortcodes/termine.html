@@ -1,3 +1,4 @@
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/termine.scss") "js" (slice "ts/termine.ts")) -}}
 {{- $events := partialCached "termine/events.html" . "termine" -}}
 {{- $feed := resources.FromString "aktuelles/termine/termine.ics" (partial "termine/calendar.html" $events) -}}
 

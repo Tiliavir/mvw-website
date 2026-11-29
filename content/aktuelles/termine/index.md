@@ -6,10 +6,6 @@ menu:
   main:
     parent: aktuelles
     weight: 100
-customCss:
-  - scss/termine.scss
-customJs:
-  - ts/termine.ts
 ---
 
 {{< termine >}}

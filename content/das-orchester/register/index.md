@@ -6,10 +6,6 @@ menu:
   main:
     parent: das-orchester
     weight: 100
-customCss:
-  - scss/register.scss
-customJs:
-  - ts/register.ts
 ---
 
 {{< register >}}

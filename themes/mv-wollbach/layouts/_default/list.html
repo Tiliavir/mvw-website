@@ -1,12 +1,4 @@
-<!DOCTYPE html>
-<html lang="de">
-{{- partial "header.html" . -}}
-<body itemscope itemtype="http://schema.org/{{- .Page.Params.schemaorg | default "WebPage" -}}">
-{{- partial "navigation.html" . -}}
-<main class="content" itemprop="mainContentOfPage">
+{{ define "main" }}
   {{ .Content }}
   {{- partial "mail-popup.html" . -}}
-</main>
-{{- partial "footer.html" . -}}
-</body>
-</html>
+{{ end }}

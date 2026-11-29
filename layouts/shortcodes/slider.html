@@ -1,3 +1,4 @@
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/carousel.scss") "js" (slice "ts/carousel.ts")) -}}
 {{- $ordinal := .Ordinal -}}
 {{- $isAboveTheFold := .Get "isAboveTheFold" | default false -}}
 {{- $images := index hugo.Data (.Get "data") -}}

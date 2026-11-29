@@ -7,10 +7,6 @@ menu:
   main:
     parent: der-verein
     weight: 100
-customCss:
-  - scss/carousel.scss
-customJs:
-  - ts/carousel.ts
 ---
 
 {{< slider data="galerie"

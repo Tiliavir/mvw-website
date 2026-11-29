@@ -1,3 +1,4 @@
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/rueckblick.scss") "js" (slice "ts/filter.ts")) -}}
 {{ with (.Page.Resources.GetMatch "rueckblick.json" | transform.Unmarshal).rueckblick }}
 
 {{ $years := slice }}

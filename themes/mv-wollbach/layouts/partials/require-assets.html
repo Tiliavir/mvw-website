@@ -1,0 +1,9 @@
+{{- /* Called by a shortcode to load its own styles and scripts: (dict "page" .Page "css" (slice …) "js" (slice …)). header.html and footer.html render them once per page; baseof.html renders .Content before header.html so the shortcodes have run. */ -}}
+{{- range $kind := slice "css" "js" -}}
+  {{- range index $ $kind -}}
+    {{- if not (resources.Get .) -}}
+      {{- errorf "require-assets: %s asset %q not found" $kind . -}}
+    {{- end -}}
+    {{- $.page.Store.Add $kind (slice .) -}}
+  {{- end -}}
+{{- end -}}

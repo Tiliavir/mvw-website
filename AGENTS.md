@@ -215,8 +215,17 @@ Example from codebase:
 
 ### Adding a New Page
 1. Create content in `content/[section]/[page]/index.md`
-2. Add page-specific SCSS in `assets/scss/[page].scss`
-3. Add page-specific TS in `assets/ts/[page].ts` if needed
+2. Add page-specific SCSS in `assets/scss/[page].scss`, listed in the page's `customCss`
+3. Add page-specific TS in `assets/ts/[page].ts` if needed, listed in the page's `customJs`
+
+### Shortcode Assets
+A shortcode that needs styles or scripts loads them itself, so pages using it need no front matter:
+```go-html-template
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/termine.scss") "js" (slice "ts/termine.ts")) -}}
+```
+`header.html`/`footer.html` render the page's `customCss`/`customJs` first, then the required assets, each once
+(`page-assets.html`). This works because `baseof.html` renders `.Content` before `header.html`; `single.html` and `list.html` only define its `main` block.
+A missing asset fails the build. `customCss`/`customJs` are for page-only assets (homepage, blog posts, search).
 
 ### Adding Images
 Optimize images before adding to the site:

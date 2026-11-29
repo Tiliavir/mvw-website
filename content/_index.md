@@ -4,8 +4,6 @@ description: Die Website des Musikvereins Wollbach 1866 e.V. Alles rund um unser
 keywords: [Musikverein, Wollbach, Blasmusik, Instrument, Orchester, Verein, Musik, Jugendarbeit, Konzert, Tickets, Events, Jahreskonzert]
 customCss:
   - scss/index.scss
-customJs:
-  - ts/termine.ts
 ---
 
 {{< comment >}}

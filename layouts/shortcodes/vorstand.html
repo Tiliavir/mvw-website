@@ -1,3 +1,4 @@
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/vorstand.scss")) -}}
 {{ with (.Page.Resources.GetMatch "vorstand.json" | transform.Unmarshal).vorstandschaft }}
 
 <table class="mvw-managing-committee-table responsive banded-rows" aria-label="Vorstand">

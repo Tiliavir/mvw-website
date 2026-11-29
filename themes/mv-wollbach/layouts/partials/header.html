@@ -67,8 +67,8 @@
       {{ .Content | safeCSS }}
     {{- end -}}
 
-    {{- $cssOpts := (dict "transpiler" "dartsass" "includePaths" (slice ".") "targetPath" (printf "css/%s.css" .File.ContentBaseName) "outputStyle" "compressed" "enableSourceMap" false) -}}
-    {{- range .Page.Params.CustomCss -}}
+    {{- range partial "page-assets.html" (dict "page" .Page "kind" "css") -}}
+      {{- $cssOpts := (dict "transpiler" "dartsass" "includePaths" (slice ".") "targetPath" (printf "css/%s.css" (path.BaseName .)) "outputStyle" "compressed" "enableSourceMap" false) -}}
       {{- with resources.Get . | toCSS $cssOpts | postCSS | minify -}}
         {{ .Content | safeCSS }}
       {{- end -}}

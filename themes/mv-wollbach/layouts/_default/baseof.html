@@ -1,12 +1,12 @@
 <!DOCTYPE html>
 <html lang="de">
+{{- /* Render the content first: its shortcodes register their assets (require-assets.html) before header.html. */ -}}
+{{- $_ := .Content -}}
 {{- partial "header.html" . -}}
 <body itemscope itemtype="http://schema.org/{{- .Page.Params.schemaorg | default "WebPage" -}}">
 {{- partial "navigation.html" . -}}
 <main class="content" itemprop="mainContentOfPage">
-  <h1 class="page-header">{{- .Title -}}{{if .Page.Params.Subtitle}}&nbsp;<small>{{.Page.Params.Subtitle -}}</small>{{- end}}</h1>
-  {{- partial "breadcrumb.html" . -}}
-  {{ .Content }}
+  {{- block "main" . }}{{ .Content }}{{ end -}}
 </main>
 {{- partial "footer.html" . -}}
 </body>

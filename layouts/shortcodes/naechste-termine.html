@@ -1,3 +1,4 @@
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/naechste-termine.scss") "js" (slice "ts/termine.ts")) -}}
 {{- $limit := int (.Get "limit" | default 3) -}}
 {{- $events := partialCached "termine/events.html" . "termine" -}}
 {{- $cutoffDays := partial "termine/cutoff-days.html" . -}}
