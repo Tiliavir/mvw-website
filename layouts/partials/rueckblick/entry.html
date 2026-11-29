@@ -1,0 +1,52 @@
+{{- /* Markup of one Rückblick entry in the year archive: (dict "entry" … "page" .Page). */ -}}
+{{- $page := .page -}}
+{{- with .entry -}}
+<h2>
+  {{ if .starttime }}
+    {{ partial "timespan" (dict "range" (partial "time-range.html" (dict "start" .starttime "end" .endtime "label" (printf "Rückblick %q" .title))) "schema" false) }}
+    &nbsp;-&nbsp;
+  {{ end }}
+  {{ .title }}
+</h2>
+
+{{ partial "year-archive/keywords.html" (dict "keywords" .keywords "visible" true) }}
+
+{{ with .images }}
+  <div class="image-gallery">
+    {{ range . }}
+
+      <figure>
+        {{ partial "image" (dict "Page" $page "src" .src "alt" .title "title" .title) }}
+        {{ with .caption }}
+          <figcaption>{{ . }}</figcaption>
+        {{ end }}
+      </figure>
+    {{ end }}
+  </div>
+{{ end }}
+
+
+{{ with .video }}
+  {{- partial "youtube-dsgvo" (dict "hash" .src "page" $page) -}}
+{{ end }}
+
+{{ .content | markdownify }}
+
+{{ with .berichte }}
+  <div class="berichte">
+    <h3>Presseberichte</h3>
+    <ul>
+      {{ range . }}
+        {{ $formattedDate := (time .date).Format "02.01.2006" }}
+        <li>
+          <a href="{{ .url }}" target="_blank" rel="noopener">
+            {{ .title }}
+          </a>
+          <small>({{ .srcTitle }}, {{ $formattedDate }})</small>
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+{{ end }}
+
+{{- end -}}

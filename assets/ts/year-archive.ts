@@ -1,4 +1,4 @@
-class Filter {
+class YearArchive {
   private static containsAll(array: string[], find: string[]): boolean {
     return find.every((v) => array.includes(v));
   }
@@ -10,14 +10,54 @@ class Filter {
   private readonly filters: string[] = [];
 
   public initialize(): void {
+    this.initializeTabs();
+
     document.querySelectorAll<HTMLButtonElement>(".keyword").forEach((el) => {
-      el.addEventListener("click", () => this.toggleFilter(Filter.text(el)));
+      el.addEventListener("click", () => this.toggleFilter(YearArchive.text(el)));
     });
 
     document.querySelector<HTMLButtonElement>(".filter-reset")?.addEventListener("click", () => {
       this.filters.splice(0, this.filters.length);
       this.updateFilter();
     });
+  }
+
+  private initializeTabs(): void {
+    const id = window.location.hash.substring(1);
+    if (id.length > 0) {
+      YearArchive.setActive(id);
+    }
+
+    document.querySelectorAll<HTMLElement>(".tab").forEach((tab) => {
+      tab.addEventListener("click", (e) => {
+        const tabId = (e.target as HTMLElement).dataset.tab;
+        if (tabId) {
+          YearArchive.setActive(tabId);
+        }
+        e.preventDefault();
+        e.stopPropagation();
+      });
+    });
+
+    document.querySelectorAll<HTMLElement>(".tab-dropdown").forEach((dropdown) => {
+      dropdown.addEventListener("click", (e) => {
+        (e.currentTarget as HTMLElement).classList.toggle("open");
+      });
+    });
+
+    document.querySelectorAll<HTMLElement>(".tab-dropdown-menu .tab").forEach((tab) => {
+      tab.addEventListener("click", (e) => {
+        (e.target as HTMLElement).closest(".tab-dropdown")?.classList.remove("open");
+      });
+    });
+  }
+
+  private static setActive(id: string): void {
+    document.querySelectorAll(".tab-pane").forEach((el) => el.classList.remove("active"));
+    document.querySelectorAll(".tab").forEach((el) => el.classList.remove("active"));
+
+    document.querySelector(`.tab-${CSS.escape(id)}`)?.classList.add("active");
+    document.getElementById(id)?.classList.add("active");
   }
 
   private toggleFilter(filter: string): void {
@@ -37,7 +77,7 @@ class Filter {
     const active = this.filters.length > 0;
 
     document.querySelectorAll<HTMLButtonElement>(".keyword").forEach((el) => {
-      const selected = this.filters.includes(Filter.text(el));
+      const selected = this.filters.includes(YearArchive.text(el));
       el.classList.toggle("active", selected);
       el.setAttribute("aria-pressed", String(selected));
     });
@@ -58,10 +98,10 @@ class Filter {
       pane.style.display = active ? "block" : "";
     });
     entries.forEach((entry) => {
-      const keywords = Array.from(entry.querySelectorAll(".keyword")).map(Filter.text);
-      entry.hidden = active && !Filter.containsAll(keywords, this.filters);
+      const keywords = Array.from(entry.querySelectorAll(".keyword")).map(YearArchive.text);
+      entry.hidden = active && !YearArchive.containsAll(keywords, this.filters);
     });
   }
 }
 
-document.addEventListener("DOMContentLoaded", () => new Filter().initialize());
+document.addEventListener("DOMContentLoaded", () => new YearArchive().initialize());

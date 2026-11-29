@@ -1,84 +1,17 @@
-{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/rueckblick.scss") "js" (slice "ts/filter.ts")) -}}
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/rueckblick.scss")) -}}
 {{ with (.Page.Resources.GetMatch "rueckblick.json" | transform.Unmarshal).rueckblick }}
 
-{{ $years := slice }}
-
+{{ $entries := slice }}
 {{ range $year, $records := . }}
-  {{ $years = $years | append $year }}
+  {{ range $records }}
+    {{ $entries = $entries | append (dict
+      "year" $year
+      "keywords" .keywords
+      "html" (partial "rueckblick/entry.html" (dict "entry" . "page" $.Page))
+    ) }}
+  {{ end }}
 {{ end }}
 
-{{ $activeYear := (index (last 1 $years) 0) }}
-
-<p class="filter-status" hidden>
-  Gefiltert nach: <span class="filter-active"></span>
-  <button type="button" class="filter-reset">Filter zurücksetzen</button>
-</p>
-{{ partial "tabs" (dict "tabs" (sort $years "value" "desc") "active" $activeYear) }}
-
-<div class="tab-content">
-  {{ range $year, $records := . }}
-  <div class="tab-pane{{ if (eq $year $activeYear) }} active{{ end }}" id="{{ $year }}">
-    {{ range $records }}
-      <div class="entry">
-        <h2>
-          {{ if .starttime }}
-            {{ partial "timespan" (dict "range" (partial "time-range.html" (dict "start" .starttime "end" .endtime "label" (printf "Rückblick %q" .title))) "schema" false) }}
-            &nbsp;-&nbsp;
-          {{ end }}
-          {{ .title }}
-        </h2>
-
-        {{ with .keywords }}
-          <fieldset class="keywords">
-            <legend class="visually-hidden">Schlagworte</legend>
-            {{ range . }}
-              <button type="button" class="keyword" aria-pressed="false">{{ . }}</button>
-            {{ end }}
-          </fieldset>
-        {{ end }}
-
-        {{ with .images }}
-          <div class="image-gallery">
-            {{ range . }}
-
-              <figure>
-                {{ partial "image" (dict "Page" $.Page "src" .src "alt" .title "title" .title) }}
-                {{ with .caption }}
-                  <figcaption>{{ . }}</figcaption>
-                {{ end }}
-              </figure>
-            {{ end }}
-          </div>
-        {{ end }}
-
-
-        {{ with .video }}
-          {{- partial "youtube-dsgvo" (dict "hash" .src "page" $.Page) -}}
-        {{ end }}
-
-        {{ .content | markdownify }}
-
-        {{ with .berichte }}
-          <div class="berichte">
-            <h3>Presseberichte</h3>
-            <ul>
-              {{ range . }}
-                {{ $formattedDate := (time .date).Format "02.01.2006" }}
-                <li>
-                  <a href="{{ .url }}" target="_blank" rel="noopener">
-                    {{ .title }}
-                  </a>
-                  <small>({{ .srcTitle }}, {{ $formattedDate }})</small>
-                </li>
-              {{ end }}
-            </ul>
-          </div>
-        {{ end }}
-
-      </div>
-    {{ end }}
-  </div>
-  {{ end }}
-</div>
+{{ partial "year-archive.html" (dict "page" $.Page "entries" $entries "selector" false) }}
 
 {{ end }}

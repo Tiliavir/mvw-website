@@ -1,0 +1,92 @@
+{{- /* Markup of one concert in the Konzerte year archive. */ -}}
+{{ partial "year-archive/keywords.html" (dict "keywords" (cond (isset . "category") (slice .category) slice) "visible" false) }}
+
+<h2 class="title">{{ default .category .title }}
+  {{ if .subtitle }}
+    <small>{{ .subtitle }}</small>
+  {{ end }}
+</h2>
+
+<span class="location">{{ .location.location }}</span>
+
+<ul class="dates">
+  {{- range .location.dates -}}
+    {{- $date := (time .) -}}
+    <li>{{ $date.Day }}. {{ index hugo.Data.monate (printf "%d" $date.Month) }} {{ $date.Year }}</li>
+  {{- end -}}
+</ul>
+
+{{ with .parts }}
+  <ul class="parts">
+    {{ range . }}
+      <li class="part">
+        <h3 class="orchestra-or-ensemble">
+          {{ .orchestraOrEnsemble }}
+          {{ with .conductor }}
+            <small class="conductor">{{ . }}</small>
+          {{ end }}
+        </h3>
+        <ul class="program">
+          {{ range .program }}
+            <li>
+              <h4 class="title">
+                {{ .title }}
+                {{ with .subtitle }}
+                  <small>{{ . }}</small>
+                {{ end }}
+              </h4>
+              {{ with .composers }}
+                <ul class="composers">
+                  {{ range . }}
+                    <li>{{ . }}</li>
+                  {{ end }}
+                </ul>
+              {{ end }}
+              {{ with .arrangers }}
+                <ul class="arrangers">
+                  {{ range . }}
+                    <li>{{ . }}</li>
+                  {{ end }}
+                </ul>
+              {{ end }}
+              {{ with .soloists }}
+                <ul class="soloists">
+                  {{ range . }}
+                    <li>
+                      <span class="part">{{ .part }}</span>
+                      <span class="name">{{ .name }}</span>
+                    </li>
+                  {{ end }}
+                </ul>
+              {{ end }}
+              {{ with .parts }}
+                <ul class="parts">
+                  {{ range . }}
+                    <li>
+                      <h5>
+                        {{.title}}
+                        {{ with .subtitle }}
+                          <small>{{ . }}</small>
+                        {{ end }}
+                      </h5>
+                      {{ with .soloists }}
+                        <ul class="soloists">
+                          {{ range .}}
+                            <li>
+                              <span class="part">{{ .part }}</span>
+                              <span class="name">{{ .name }}</span>
+                            </li>
+                          {{ end }}
+                        </ul>
+                      {{ end }}
+                    </li>
+                  {{ end }}
+                </ul>
+              {{ end }}
+            </li>
+          {{ end }}
+        </ul>
+      </li>
+    {{ end }}
+  </ul>
+{{ end }}

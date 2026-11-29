@@ -230,6 +230,12 @@ A shortcode that needs styles or scripts loads them itself, so pages using it ne
 (`page-assets.html`). This works because `baseof.html` renders `.Content` before `header.html`; `single.html` and `list.html` only define its `main` block.
 A missing asset fails the build. `customCss`/`customJs` are for page-only assets (homepage, blog posts, search).
 
+### Year Archive
+Konzerte and Rückblick are year archives: `partials/year-archive.html` takes entries (`year`, `keywords`,
+`class`, rendered `html`) and owns grouping, tabs, newest year active, keyword filter, styles
+(`scss/year-archive.scss`) and script (`ts/year-archive.ts`). An entry renders its keyword buttons with
+`year-archive/keywords.html`; the page's own partial (`konzerte/entry.html`, `rueckblick/entry.html`) renders the rest.
+
 ### Adding Images
 Optimize images before adding to the site:
 ```bash
