@@ -1,0 +1,6 @@
+{{- /* Days after its end an event still counts as upcoming (site param termine.cutoffDays); rendered as data-cutoff-days for assets/ts/termine.ts. */ -}}
+{{- $days := index site.Params "termine" "cutoffdays" -}}
+{{- if eq $days nil -}}
+  {{- errorf "site param termine.cutoffDays is missing" -}}
+{{- end -}}
+{{- return int $days -}}

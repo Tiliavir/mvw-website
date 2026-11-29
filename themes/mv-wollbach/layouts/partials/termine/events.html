@@ -1,17 +1,13 @@
-{{- /* Flat, chronologically sorted list of all Termine with parsed times, slug, links and calendar file. */ -}}
+{{- /* Flat, chronologically sorted list of all Termine with parsed times (time-range.html), slug, links and calendar file. */ -}}
 {{- $termine := site.GetPage "/aktuelles/termine" -}}
 {{- $data := ($termine.Resources.GetMatch "termine.json" | transform.Unmarshal).termine -}}
-{{- $zone := `(Z|[+-]\d{2}:\d{2})$` -}}
 {{- $events := slice -}}
 {{- $slugs := slice -}}
 {{- range $year, $records := $data -}}
   {{- range $records -}}
     {{- $title := .title -}}
-    {{- $start := time.AsTime (replaceRE $zone "" .starttime) "Europe/Berlin" -}}
-    {{- $end := time.AsTime (replaceRE $zone "" (default .starttime .endtime)) "Europe/Berlin" -}}
-    {{- if gt $start $end -}}
-      {{- errorf "Termin %q: start (%s) is supposed to be before end (%s)!" .title $start $end -}}
-    {{- end -}}
+    {{- $range := partial "time-range.html" (dict "start" .starttime "end" .endtime "label" (printf "Termin %q" .title)) -}}
+    {{- $start := $range.start -}}
     {{- if ne (string $start.Year) $year -}}
       {{- errorf "Termin %q starts in %d but is listed under %s" .title $start.Year $year -}}
     {{- end -}}
@@ -47,11 +43,10 @@
       "year" $year
       "location" .location
       "description" .description
-      "starttime" .starttime
-      "endtime" .endtime
       "start" $start
-      "end" $end
-      "allDay" (and (eq $start.Hour 0) (eq $start.Minute 0))
+      "end" $range.end
+      "allDay" $range.allDay
+      "endHasTime" $range.endHasTime
       "slug" $slug
       "page" $page
       "map" $map

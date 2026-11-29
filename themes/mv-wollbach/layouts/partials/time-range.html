@@ -1,0 +1,13 @@
+{{- /* Parses start/end strings (local time Europe/Berlin, a trailing zone is ignored) into start, end and allDay; end defaults to start. A start at 00:00 means all day. */ -}}
+{{- $zone := `(Z|[+-]\d{2}:\d{2})$` -}}
+{{- $start := time.AsTime (replaceRE $zone "" .start) "Europe/Berlin" -}}
+{{- $end := time.AsTime (replaceRE $zone "" (default .start .end)) "Europe/Berlin" -}}
+{{- if gt $start $end -}}
+  {{- errorf "%s: start (%s) is supposed to be before end (%s)!" .label $start $end -}}
+{{- end -}}
+{{- return dict
+  "start" $start
+  "end" $end
+  "allDay" (and (eq $start.Hour 0) (eq $start.Minute 0))
+  "endHasTime" (not (and (eq $end.Hour 0) (eq $end.Minute 0)))
+-}}
