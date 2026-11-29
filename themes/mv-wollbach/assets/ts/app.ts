@@ -3,7 +3,6 @@ class App {
     App.registerScroll();
     App.fixAnchors();
     App.registerPopUp();
-    App.initializeTabs();
   }
 
   private static registerScroll(): void {
@@ -65,53 +64,6 @@ class App {
         popup.remove();
       });
     }
-  }
-
-  private static setActive(id: string): void {
-    document.querySelectorAll(".tab-pane").forEach((el) => el.classList.remove("active"));
-    document.querySelectorAll(".tab").forEach((el) => el.classList.remove("active"));
-
-    document.querySelector(`.tab-${id}`)?.classList.add("active");
-    document.getElementById(id)?.classList.add("active");
-  }
-
-  public static initializeTabs(): void {
-    const url: string = window.location.href;
-
-    const startIndex = url.indexOf("#") + 1;
-    if (startIndex > 0) {
-      const id = url.substring(startIndex);
-      if (id.length > 0) {
-        App.setActive(id);
-      }
-    }
-
-    document.querySelectorAll<HTMLElement>(".tab").forEach((tab) => {
-      tab.addEventListener("click", (e) => {
-        const target = e.target as HTMLElement;
-        const tabId = target.dataset.tab;
-        console.log(tabId);
-        if (tabId) {
-          App.setActive(tabId);
-        }
-        e.preventDefault(); // prevent auto scroll to target
-        e.stopPropagation();
-      });
-    });
-
-    document.querySelectorAll<HTMLElement>(".tab-dropdown").forEach((dropdown) => {
-      dropdown.addEventListener("click", (e) => {
-        const target = e.currentTarget as HTMLElement;
-        target.classList.toggle("open");
-      });
-    });
-
-    document.querySelectorAll<HTMLElement>(".tab-dropdown-menu .tab").forEach((tab) => {
-      tab.addEventListener("click", (e) => {
-        const dropdown = (e.target as HTMLElement).closest(".tab-dropdown");
-        if (dropdown) dropdown.classList.remove("open");
-      });
-    });
   }
 }
 

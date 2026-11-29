@@ -1,0 +1,47 @@
+{{- /*
+  Entries grouped by year in tabs, newest year active, filterable by keyword (assets/ts/year-archive.ts).
+  (dict "page" .Page "entries" (slice (dict "year" 2025 "keywords" (slice …) "class" "…" "html" …)) "selector" true)
+  Panes run oldest to newest (the order shown while filtering), tabs newest first; entries keep their order within a year. Each entry renders its own keywords with year-archive/keywords.html.
+  selector: true shows all keywords as a filter above the tabs; false shows the active filter with a reset button.
+*/ -}}
+{{- partial "require-assets.html" (dict "page" .page "css" (slice "scss/year-archive.scss") "js" (slice "ts/year-archive.ts")) -}}
+{{- $years := slice -}}
+{{- $keywords := slice -}}
+{{- range .entries -}}
+  {{- $years = $years | append (int .year) -}}
+  {{- $keywords = $keywords | append (.keywords | default slice) -}}
+{{- end -}}
+{{- $years = sort (uniq $years) "value" "asc" -}}
+{{- $active := index (last 1 $years) 0 -}}
+
+{{ if .selector }}
+  {{ with uniq $keywords }}
+  <fieldset class="keyword-selector">
+  <legend class="visually-hidden">Filter</legend>
+  {{ range sort . "value" "asc" }}
+    <button type="button" class="keyword" aria-pressed="false">{{ . }}</button>
+  {{ end }}
+  </fieldset>
+  {{ end }}
+{{ else }}
+<p class="filter-status" hidden>
+  Gefiltert nach: <span class="filter-active"></span>
+  <button type="button" class="filter-reset">Filter zurücksetzen</button>
+</p>
+{{ end }}
+{{ partial "year-archive/tabs.html" (dict "tabs" (sort $years "value" "desc") "active" $active) }}
+
+<div class="tab-content">
+  {{ range $years }}
+    {{ $year := . }}
+    <div class="tab-pane{{ if eq $year $active }} active{{ end }}" id="{{ $year }}">
+    {{ range $.entries }}
+      {{ if eq (int .year) $year }}
+      <div class="entry{{ with .class }} {{ . }}{{ end }}">
+        {{ .html }}
+      </div>
+      {{ end }}
+    {{ end }}
+    </div>
+  {{ end }}
+</div>

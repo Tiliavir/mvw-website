@@ -1,0 +1,17 @@
+{{- /* Keyword buttons of one year-archive entry: (dict "keywords" (slice …) "visible" bool). Hidden ones only feed the filter. */ -}}
+{{ with .keywords }}
+  {{ if $.visible }}
+  <fieldset class="keywords">
+    <legend class="visually-hidden">Schlagworte</legend>
+    {{ range . }}
+      <button type="button" class="keyword" aria-pressed="false">{{ . }}</button>
+    {{ end }}
+  </fieldset>
+  {{ else }}
+  <div class="keywords hidden">
+    {{ range . }}
+      <button type="button" class="keyword" aria-pressed="false">{{ . }}</button>
+    {{ end }}
+  </div>
+  {{ end }}
+{{ end }}

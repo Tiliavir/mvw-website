@@ -1,8 +1,0 @@
-{{ with .keywords }}
-<fieldset class="keyword-selector">
-<legend class="visually-hidden">Filter</legend>
-{{ range . }}
-  <button type="button" class="keyword" aria-pressed="false">{{ . }}</button>
-{{ end }}
-</fieldset>
-{{ end }}
