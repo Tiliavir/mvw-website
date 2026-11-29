@@ -33,6 +33,9 @@ Runs stylelint (SCSS), Biome (lint + format check for TypeScript/JavaScript) and
 - `stylelint '**/*.scss'`
 - `biome check .`
 - `tsc -p tsconfig.typecheck.json` (type check only, Hugo's `js.Build` compiles the TypeScript)
+- `npm run validate:data`: every `*.json` in `content/` and `data/` against the schema its `$schema` points to
+  (`scripts/validate-data.mjs`: Ajv in strict mode for JSON Schema 2020-12, formats via `ajv-formats`). Templates
+  check only what a schema can't express (start before end, year key, duplicates, linked pages).
 
 ### Formatting
 ```bash

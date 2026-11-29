@@ -21,13 +21,13 @@
               },
               "starttime": {
                 "type": "string",
-                "format": "date",
-                "description": "Beginn der Veranstaltung"
+                "anyOf": [{ "format": "date" }, { "format": "date-time" }],
+                "description": "Beginn der Veranstaltung (Datum oder Datum mit Uhrzeit)"
               },
               "endtime": {
                 "type": "string",
-                "format": "date",
-                "description": "Ende der Veranstaltung (optional)"
+                "anyOf": [{ "format": "date" }, { "format": "date-time" }],
+                "description": "Ende der Veranstaltung (optional, Datum oder Datum mit Uhrzeit)"
               },
               "content": {
                 "type": "string",
@@ -69,8 +69,7 @@
                 "properties": {
                   "src": {
                     "type": "string",
-                    "format": "uri",
-                    "description": "Link zum Video"
+                    "description": "YouTube-Video-ID"
                   }
                 },
                 "additionalProperties": false
@@ -88,7 +87,7 @@
                     },
                     "date": {
                       "type": "string",
-                      "format": "date",
+                      "anyOf": [{ "format": "date" }, { "format": "date-time" }],
                       "description": "Erscheinungsdatum des Berichts"
                     },
                     "url": {

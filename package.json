@@ -17,6 +17,8 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
     "@types/lunr": "2.3.7",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
     "autoprefixer": "10.7.0",
     "glob-all": "3.3.1",
     "mvw-search-index": "3.0.3",
@@ -33,7 +35,8 @@
   },
   "scripts": {
     "validate": "node validate.mjs && echo \"\\033[33m[WARN] Validation is skipping some rules - check if still required, or if view-transitions are finally stable.\\033[0m\"",
-    "lint": "stylelint '**/*.scss' && biome check . && tsc -p tsconfig.typecheck.json",
+    "lint": "stylelint '**/*.scss' && biome check . && tsc -p tsconfig.typecheck.json && npm run validate:data",
+    "validate:data": "node scripts/validate-data.mjs",
     "build": "hugo --minify && npm run validate",
     "index": "mvw-search-index '**/*.html' public/suche/index.json main --cwd public --language de --base-url / --strip-index-html",
     "postinstall": "npm run lint",
