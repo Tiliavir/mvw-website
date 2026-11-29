@@ -33,6 +33,10 @@ Runs stylelint (SCSS), Biome (lint + format check for TypeScript/JavaScript) and
 - `stylelint '**/*.scss'`
 - `biome check .`
 - `tsc -p tsconfig.typecheck.json` (type check only, Hugo's `js.Build` compiles the TypeScript)
+- `npm run validate:data`: every `*.json` in `content/` and `data/` against the schema its `$schema` points to
+  (`scripts/validate-data.mjs`, no dependency). It supports only the schema keywords the schemas use and fails on
+  any other keyword, so extend the script before using a new one. Templates check only what a schema can't
+  express (start before end, year key, duplicates, linked pages).
 
 ### Formatting
 ```bash
