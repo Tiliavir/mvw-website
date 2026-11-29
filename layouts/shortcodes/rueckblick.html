@@ -21,7 +21,7 @@
       <div class="entry">
         <h2>
           {{ if .starttime }}
-            {{ partial "timespan" (dict "start" .starttime "end" .endtime "schema" false) }}
+            {{ partial "timespan" (dict "range" (partial "time-range.html" (dict "start" .starttime "end" .endtime "label" (printf "Rückblick %q" .title))) "schema" false) }}
             &nbsp;-&nbsp;
           {{ end }}
           {{ .title }}

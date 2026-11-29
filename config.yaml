@@ -77,3 +77,5 @@ privacy:
 
 params:
   repository: https://github.com/Tiliavir/mvw-website.git
+  termine:
+    cutoffDays: 3
