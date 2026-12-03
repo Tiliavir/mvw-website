@@ -58,6 +58,7 @@ header {
 
   @include breakpoint.breakpoint(0, global-variables.$mobile-max-width) {
     width: 100%;
+    min-height: 0;
     gap: var(--space-3);
 
     .mvw-brand {
@@ -68,10 +69,14 @@ header {
       width: 100%;
 
       figure {
-        min-height: 200px;
+        min-height: 0;
       }
     }
   }
+}
+
+header + .hero {
+  margin-top: var(--space-6);
 }
 
 .tiles {
