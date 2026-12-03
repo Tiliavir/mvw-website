@@ -1,4 +1,4 @@
-{{- /* schema.org MusicEvent of one concert normalised by konzerte/concert.html: (dict "concert" … "url" …). */ -}}
+{{- /* schema.org MusicEvents of one concert normalised by konzerte/concert.html, one per date: (dict "concert" … "url" …). */ -}}
 {{- $concert := .concert -}}
 {{- $dates := $concert.dateStrings -}}
 {{- $performers := slice -}}
@@ -44,7 +44,7 @@
 
 {{- $soloists := slice -}}
 {{- range $concert.soloists -}}
-  {{- $soloists = $soloists | append (dict "@type" "Role" "roleName" .part "performer" (dict "@type" "Person" "name" .name)) -}}
+  {{- $soloists = $soloists | append (dict "@type" "Person" "name" .name "description" .part) -}}
 {{- end -}}
 
 {{- $description := $concert.category -}}
@@ -52,23 +52,25 @@
   {{- $description = printf "%s: %s" $concert.category . -}}
 {{- end -}}
 
-{{- $event := dict
-  "@type" "MusicEvent"
-  "name" $concert.name
-  "description" $description
-  "url" .url
-  "startDate" (index $dates 0)
-  "location" (dict "@type" "Place" "name" $concert.location)
-  "performer" ($performers | append $soloists)
-  "workPerformed" $works
+{{- $location := dict
+  "@type" "Place"
+  "name" $concert.location.name
+  "address" $concert.location.address
 -}}
 
-{{- if gt (len $dates) 1 -}}
-  {{- $subEvents := slice -}}
-  {{- range $dates -}}
-    {{- $subEvents = $subEvents | append (dict "@type" "MusicEvent" "name" $concert.name "startDate" .) -}}
-  {{- end -}}
-  {{- $event = merge $event (dict "endDate" (index $dates (sub (len $dates) 1)) "subEvent" $subEvents) -}}
+{{- $events := slice -}}
+{{- range $dates -}}
+  {{- $events = $events | append (dict
+    "@type" "MusicEvent"
+    "name" $concert.name
+    "description" $description
+    "url" $.url
+    "startDate" .
+    "endDate" .
+    "location" $location
+    "performer" ($performers | append $soloists)
+    "workPerformed" $works
+  ) -}}
 {{- end -}}
 
-{{- return $event -}}
+{{- return $events -}}

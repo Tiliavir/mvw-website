@@ -5,7 +5,8 @@
       "category": "Jahreskonzert",
       "title": "Die Urgewalten",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "1999-01-16"
         ]
@@ -76,7 +77,8 @@
       "category": "Jahreskonzert",
       "title": "On Broadway",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2000-01-15"
         ]
@@ -125,7 +127,8 @@
       "category": "Jahreskonzert",
       "title": "Das Meer",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2001-01-20"
         ]
@@ -194,7 +197,8 @@
       "category": "Jahreskonzert",
       "title": "... von Brettern, die die Welt bedeuten",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2002-01-19"
         ]
@@ -262,7 +266,8 @@
       "category": "Jahreskonzert",
       "title": "Pilatus, Berg der Drachen",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2003-01-18"
         ]
@@ -354,7 +359,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2004-01-17"
         ]
@@ -466,7 +472,8 @@
       "category": "Jahreskonzert",
       "title": "Ungarn",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2005-01-22"
         ]
@@ -502,7 +509,8 @@
       "category": "Jahreskonzert",
       "title": "Best of 10 Years",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2006-01-21"
         ]
@@ -555,7 +563,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2008-01-19"
         ]
@@ -616,7 +625,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2009-01-17"
         ]
@@ -684,7 +694,8 @@
     {
       "category": "Kirchenkonzert",
       "location": {
-        "location": "Kirche Wollbach",
+        "name": "Kirche Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2009-04-09"
         ]
@@ -753,7 +764,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2010-01-23"
         ]
@@ -820,7 +832,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2011-01-22"
         ]
@@ -967,7 +980,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2012-01-21"
         ]
@@ -1035,7 +1049,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2013-01-19"
         ]
@@ -1146,7 +1161,8 @@
     {
       "category": "Kirchenkonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2013-04-12"
         ]
@@ -1232,7 +1248,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2014-01-18"
         ]
@@ -1310,7 +1327,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2015-01-23",
           "2015-01-24"
@@ -1351,7 +1369,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2016-01-22",
           "2016-01-23"
@@ -1588,7 +1607,8 @@
     {
       "category": "Kirchenkonzert",
       "location": {
-        "location": "evangelische Stadtkirche Kandern",
+        "name": "evangelische Stadtkirche Kandern",
+        "address": "79400 Kandern, Deutschland",
         "dates": [
           "2016-05-08"
         ]
@@ -1661,7 +1681,8 @@
     {
       "category": "Adventskonzert",
       "location": {
-        "location": "Kirche Wollbach",
+        "name": "Kirche Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2016-12-04"
         ]
@@ -1785,7 +1806,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2017-01-27",
           "2017-01-28"
@@ -1921,7 +1943,8 @@
     {
       "category": "Frühlingskonzert",
       "location": {
-        "location": "Le Triangle, Huningue",
+        "name": "Le Triangle, Huningue",
+        "address": "Huningue, Frankreich",
         "dates": [
           "2017-04-02"
         ]
@@ -2052,7 +2075,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2018-01-26",
           "2018-01-27"
@@ -2138,7 +2162,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2019-01-25",
           "2019-01-26"
@@ -2257,7 +2282,8 @@
       "category": "Konzert",
       "title": "Forsthof Open-Air",
       "location": {
-        "location": "Forsthof Wollbach",
+        "name": "Forsthof Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2019-06-22"
         ]
@@ -2352,7 +2378,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2020-01-31",
           "2020-02-01"
@@ -2454,7 +2481,8 @@
     {
       "category": "Jahreskonzert",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2022-03-11",
           "2022-03-12"
@@ -2501,7 +2529,8 @@
       "category": "Konzert",
       "title": "Open-Air",
       "location": {
-        "location": "Wollbach",
+        "name": "Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2022-06-25"
         ]
@@ -2591,7 +2620,8 @@
       "category": "Jahreskonzert",
       "title": "ROCK Symphony",
       "location": {
-        "location": "Wollbach",
+        "name": "Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2023-01-26",
           "2023-01-27",
@@ -2637,7 +2667,8 @@
       "category": "Konzert",
       "title": "Open-Air",
       "location": {
-        "location": "Schulhof Wollbach",
+        "name": "Schulhof Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2023-07-01"
         ]
@@ -2730,7 +2761,8 @@
       "category": "Jahreskonzert",
       "title": "Hör gut zu!",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2024-01-26",
           "2024-01-27"
@@ -2818,7 +2850,8 @@
       "category": "Konzert",
       "title": "Wollbach Open-Air",
       "location": {
-        "location": "Schulhof Wollbach",
+        "name": "Schulhof Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2024-07-06"
         ]
@@ -3081,7 +3114,8 @@
       "category": "Jahreskonzert",
       "title": "Leinen los!",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2025-01-31",
           "2025-02-01"
@@ -3143,7 +3177,8 @@
       "title": "Wollbach Open-Air",
       "subtitle": "",
       "location": {
-        "location": "Schulhof Wollbach",
+        "name": "Schulhof Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2025-07-05"
         ]
@@ -3280,7 +3315,8 @@
       "title": "Summerstage Freiburg",
       "subtitle": "Open-Air vor dem Theater Freiburg",
       "location": {
-        "location": "Theaterplatz Freiburg",
+        "name": "Theaterplatz Freiburg",
+        "address": "Freiburg im Breisgau, Deutschland",
         "dates": [
           "2025-07-11"
         ]
@@ -3372,7 +3408,8 @@
       "category": "Jahreskonzert",
       "title": "Let the Good Times Roll!",
       "location": {
-        "location": "Kandertalhalle Wollbach",
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
         "dates": [
           "2026-01-24",
           "2026-01-25",
@@ -3552,7 +3589,8 @@
       "category": "Konzert",
       "title": "Open-Air 2026",
       "location": {
-        "location": "Schulhof Wollbach",
+        "name": "Schulhof Wollbach",
+        "address": "Wollbach, 79400 Kandern, Deutschland",
         "dates": [
           "2026-07-04"
         ]
