@@ -6,19 +6,17 @@ customCss:
   - scss/index.scss
 ---
 
-{{< comment >}}
 <header>
   <div class="open-air">
-    <a href="{{< ref "2026-open-air.md" >}}">
-      {{< figure src="img/open-air.jpg"
-                 alt="Open-Air 2026"
+    <a href="{{< ref "2027-jahreskonzert.md" >}}">
+      {{< figure src="img/27_konzert_banner.webp"
+                 alt="Jahreskonzert 2027: Was bleibt. Musik über das, was weiterlebt. 22. + 23. Januar 2027"
                  sizes="(max-width: 480px) 480px, 768px"
                  isAboveTheFold=true
       >}}
     </a>
   </div>
 </header>
-{{< /comment >}}
 
 {{< hero src="img/slider/alle-3.jpg"
           alt="Das ganze Orchester mit Instrumenten vor einem historischen Gebäude"
