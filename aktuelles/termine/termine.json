@@ -120,7 +120,8 @@
           }
         },
         "starttime": "2027-01-22T20:00:00Z",
-        "endtime": "2027-01-23T23:00:00Z"
+        "endtime": "2027-01-23T23:00:00Z",
+        "page": "/blog/2027-jahreskonzert"
       },
       {
         "title": "Open Air",

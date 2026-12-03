@@ -34,11 +34,15 @@
           },
           "location": {
             "type": "object",
-            "required": ["location", "dates"],
+            "required": ["name", "address", "dates"],
             "properties": {
-              "location": {
+              "name": {
                 "type": "string",
                 "description": "Veranstaltungsort"
+              },
+              "address": {
+                "type": "string",
+                "description": "Adresse des Veranstaltungsorts"
               },
               "dates": {
                 "type": "array",
@@ -70,7 +74,7 @@
                   "type": "array",
                   "items": {
                     "type": "object",
-                    "required": ["title", "composers"],
+                    "required": ["title"],
                     "properties": {
                       "title": {
                         "type": "string",
