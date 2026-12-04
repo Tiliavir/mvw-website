@@ -3630,6 +3630,86 @@
           ]
         }
       ]
+    },
+    {
+      "category": "Jahreskonzert",
+      "title": "Was bleibt.",
+      "subtitle": "Musik über das, was weiterlebt.",
+      "location": {
+        "name": "Kandertalhalle Wollbach",
+        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
+        "dates": [
+          "2027-01-22",
+          "2027-01-23"
+        ]
+      },
+      "parts": [
+        {
+          "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
+          "conductor": "Oliver Hauser",
+          "program": [
+            {
+              "title": "Music from Space",
+              "composers": [
+                "Otto M. Schwarz"
+              ]
+            },
+            {
+              "title": "Cyrano",
+              "composers": [
+                "Otto M. Schwarz"
+              ]
+            },
+            {
+              "title": "Oblivion",
+              "composers": [
+                "Astor Piazzolla"
+              ]
+            },
+            {
+              "title": "Cleopatra",
+              "composers": [
+                "José Alberto Pina"
+              ]
+            },
+            {
+              "title": "Los Libros Olvidados",
+              "composers": [
+                "Johan de Meij"
+              ]
+            },
+            {
+              "title": "Cinema Paradiso",
+              "composers": [
+                "Ennio Morricone",
+                "Andrea Morricone"
+              ]
+            },
+            {
+              "title": "In This Breath",
+              "composers": [
+                "Shuying Li"
+              ]
+            },
+            {
+              "title": "Spiritual Symphony",
+              "composers": [
+                "Benjamin Horne"
+              ]
+            },
+            {
+              "title": "Serenity",
+              "subtitle": "Zugabe",
+              "composers": [
+                "Ola Gjeilo"
+              ],
+              "arrangers": [
+                "J. Eric Wilson"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
