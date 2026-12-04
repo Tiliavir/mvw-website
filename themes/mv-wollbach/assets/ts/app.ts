@@ -3,6 +3,7 @@ class App {
     App.registerScroll();
     App.fixAnchors();
     App.registerPopUp();
+    App.registerThemeSwitch();
   }
 
   private static registerScroll(): void {
@@ -28,6 +29,28 @@ class App {
     anchors.forEach((anchor) => {
       anchor.href = pathname + anchor.getAttribute("href");
     });
+  }
+
+  private static registerThemeSwitch(): void {
+    const themeSwitch = document.querySelector<HTMLFieldSetElement>(".theme-switch");
+    if (!themeSwitch) return;
+
+    const current = document.documentElement.dataset.theme ?? "system";
+    const selected = themeSwitch.querySelector<HTMLInputElement>(`input[value="${current}"]`);
+    if (selected) selected.checked = true;
+
+    themeSwitch.addEventListener("change", (event) => {
+      const value = (event.target as HTMLInputElement).value;
+      if (value === "light" || value === "dark") {
+        document.documentElement.dataset.theme = value;
+        localStorage.setItem("mvw-theme", value);
+      } else {
+        delete document.documentElement.dataset.theme;
+        localStorage.removeItem("mvw-theme");
+      }
+    });
+
+    themeSwitch.hidden = false;
   }
 
   private static registerPopUp(): void {

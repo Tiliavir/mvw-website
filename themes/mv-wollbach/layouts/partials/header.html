@@ -61,6 +61,10 @@
   {{- end }}
   {{- end }}
 
+  {{ with resources.Get "ts/theme.ts" | js.Build | minify -}}
+    <script>{{ .Content | safeJS }}</script>
+  {{- end }}
+
   <style class="critical">
     {{- $cssOpts := (dict "transpiler" "dartsass" "includePaths" (slice ".") "targetPath" "css/app.css" "outputStyle" "compressed" "enableSourceMap" false ) -}}
     {{- with resources.Get "scss/app.scss" | resources.ExecuteAsTemplate "style.app.css" . | toCSS $cssOpts | postCSS | minify -}}
