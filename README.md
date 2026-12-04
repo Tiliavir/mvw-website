@@ -16,7 +16,8 @@ hugo serve
 ```
 
 ## Deploy
-Deployment happens automatically on tag on master.
+Bump the `version` in `package.json` (`YY.MM.DD`) in the PR. On merge to `main`, CI deploys the site and tags
+the version, if that tag doesn't exist yet. Never push tags by hand.
 
 ## Best Practices
 ### Add images

@@ -78,6 +78,11 @@ The project uses GitHub Actions (see `.github/workflows/ci.yml`). CI runs:
 
 **Note**: There are no automated tests in this project. The CI pipeline only validates linting and build.
 
+### Release
+`.github/workflows/deploy.yml` runs on every push to `main`. If the `version` in `package.json` (`YY.MM.DD`,
+no `v`) has no tag yet, it builds, deploys via FTPS, archives the build on `release-diff` and tags the version.
+To release, bump the version in the PR. Never push tags by hand.
+
 ---
 
 ## Code Style Guidelines
