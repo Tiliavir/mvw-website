@@ -29,14 +29,11 @@ table {
 
 .banded-rows {
   tr {
+    background-color: transparent;
     transition: background-color var(--transition-fast);
 
-    &:nth-child(even) {
+    &:nth-child(even of :not([hidden])):not(:hover) {
       background-color: color-mix(in srgb, var(--color-surface) 50%, transparent);
-    }
-
-    &:nth-child(odd) {
-      background-color: transparent;
     }
 
     &:hover {
@@ -91,10 +88,6 @@ table {
         border-radius: var(--radius-sm);
         margin-bottom: var(--space-2);
 
-        &:nth-of-type(even) {
-          background-color: $row-alternation-bg-color;
-        }
-
         td {
           border-bottom-width: 0;
 
@@ -102,6 +95,10 @@ table {
             font-weight: 600;
           }
         }
+      }
+
+      &:not(.banded-rows) tr:nth-of-type(even) {
+        background-color: $row-alternation-bg-color;
       }
 
       img {
