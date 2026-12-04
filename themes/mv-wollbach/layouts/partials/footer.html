@@ -37,6 +37,15 @@
     </ul>
   </div>
 
+  <div class="footer-bottom">
+    <fieldset class="theme-switch" hidden>
+      <legend>Darstellung</legend>
+      <label><input type="radio" name="theme" value="system" checked/> Automatisch</label>
+      <label><input type="radio" name="theme" value="light"/> Hell</label>
+      <label><input type="radio" name="theme" value="dark"/> Dunkel</label>
+    </fieldset>
+  </div>
+
   {{ range .Page.Params.CustomExternalJs -}}
     <script defer src="{{ . }}"></script>
   {{- end }}

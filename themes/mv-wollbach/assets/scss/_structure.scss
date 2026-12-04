@@ -27,7 +27,8 @@ header {
   }
 
   .footer {
-    .footer-columns {
+    .footer-columns,
+    .footer-bottom {
       @extend %width-and-padding-reset;
     }
   }
@@ -98,6 +99,53 @@ header {
     stroke-width: 1.8;
     stroke-linecap: round;
     stroke-linejoin: round;
+  }
+
+  .footer-bottom {
+    @extend %content-width-behavior;
+    margin-top: var(--space-5);
+    padding-top: var(--space-4);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .theme-switch {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-1) var(--space-5);
+    border: 0;
+    margin: 0;
+    padding: 0;
+
+    legend {
+      float: left;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-nav-text-strong);
+      padding: 0;
+
+      @include breakpoint.breakpoint(0, global-variables.$mobile-max-width) {
+        width: 100%;
+      }
+    }
+
+    label {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-2);
+      min-height: 32px;
+      cursor: pointer;
+
+      &:hover {
+        color: var(--color-nav-text-strong);
+      }
+    }
+
+    input {
+      accent-color: var(--color-accent);
+      margin: 0;
+    }
   }
 
   a,
