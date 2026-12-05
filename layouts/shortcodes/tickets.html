@@ -1,0 +1,20 @@
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/tickets.scss")) -}}
+{{- $href := .Get "href" -}}
+{{- if not $href -}}
+  {{- errorf "tickets: href missing | %s" .Position -}}
+{{- end -}}
+<div class="tickets">
+  <div class="tickets-banner">{{ .Inner }}</div>
+  <aside class="tickets-stub" aria-label="{{ .Get "label" | default "Eintrittskarten" }}">
+    <span class="tickets-label">{{ .Get "label" | default "Eintrittskarten" }}</span>
+    {{- with .Get "date" }}<span class="tickets-date">{{ . }}</span>{{ end }}
+    {{- with .Get "note" }}<span class="tickets-note">{{ . }}</span>{{ end }}
+    <a class="tickets-button unstyled" href="{{ $href }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/>
+        <path d="M14 6v12" stroke-dasharray="2 2"/>
+      </svg>
+      {{ .Get "button" | default "Tickets kaufen" }}
+    </a>
+  </aside>
+</div>

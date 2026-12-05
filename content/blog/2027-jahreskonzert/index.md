@@ -9,9 +9,14 @@ menu:
     parent: blog
 ---
 
+{{< tickets href="https://tickets.mv-wollbach.de"
+            date="22. + 23. Januar 2027"
+            note="Vorverkauf ab 19. Dezember"
+>}}
 {{< figure src="img/27_konzert_banner.webp"
            alt="Jahreskonzert 2027 – Was bleibt. Musik über das, was weiterlebt. 22. + 23. Januar 2027, jeweils 20 Uhr, Kandertalhalle Wollbach"
 >}}
+{{< /tickets >}}
 
 # Jahreskonzert 2027 <sub>Was bleibt.</sub>
 
