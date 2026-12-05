@@ -24,10 +24,16 @@ class Appointments {
         });
       }
 
-      list.querySelectorAll<HTMLElement>("h2").forEach((heading) => {
-        const next = heading.nextElementSibling as HTMLElement | null;
-        if (next?.tagName === "TABLE" && next.offsetHeight === 0) {
-          heading.style.display = "none";
+      list.querySelectorAll<HTMLTableElement>("table").forEach((table) => {
+        const hasUpcoming = Array.from(table.querySelectorAll<HTMLElement>(Appointments.eventSelector)).some(
+          (event) => !event.hidden,
+        );
+        if (!hasUpcoming) {
+          table.hidden = true;
+          const heading = table.previousElementSibling as HTMLElement | null;
+          if (heading?.tagName === "H2") {
+            heading.hidden = true;
+          }
         }
       });
     });
