@@ -7,6 +7,10 @@ customCss:
 ---
 
 <header>
+  {{< tickets href="https://tickets.mv-wollbach.de"
+              date="22. + 23. Januar 2027"
+              note="Vorverkauf ab 19. Dezember"
+  >}}
   <div class="open-air">
     <a href="{{< ref "2027-jahreskonzert.md" >}}">
       {{< figure src="img/27_konzert_banner.webp"
@@ -16,6 +20,7 @@ customCss:
       >}}
     </a>
   </div>
+  {{< /tickets >}}
 </header>
 
 {{< hero src="img/slider/alle-3.jpg"
