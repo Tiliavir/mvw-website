@@ -1639,6 +1639,102 @@
       ]
     },
     {
+      "id": "2016-07-09-konzert",
+      "category": "Konzert",
+      "location": "kandertalhalle",
+      "dates": [
+        "2016-07-09"
+      ],
+      "title": "Konzert des Jugendorchesters",
+      "subtitle": "Doppelkonzert mit dem Verbandsjugendorchester",
+      "parts": [
+        {
+          "orchestraOrEnsemble": "Jugendorchester Wollbach",
+          "conductor": "Michael Bierwirth",
+          "program": [
+            {
+              "title": "Soundtrack",
+              "composers": [
+                "John Williams"
+              ]
+            },
+            {
+              "title": "A Tribute to Marvin Hamlisch",
+              "composers": [
+                "Michael Brown"
+              ]
+            },
+            {
+              "title": "Highlights from Brave",
+              "composers": [
+                "Sean O´Loughlin"
+              ]
+            },
+            {
+              "title": "Of Sea and Song",
+              "composers": [
+                "Patrick Roszell"
+              ]
+            },
+            {
+              "title": "Baba Yetu",
+              "composers": [
+                "Douglas E. Wagner"
+              ]
+            },
+            {
+              "title": "Runaway Baby",
+              "composers": [
+                "Bruno Mars"
+              ],
+              "arrangers": [
+                "Paul Murtha"
+              ]
+            },
+            {
+              "title": "Curtain Call",
+              "composers": [
+                "John Wasson"
+              ]
+            }
+          ]
+        },
+        {
+          "orchestraOrEnsemble": "Verbandsjugendorchester des Alemannischen Musikverbandes",
+          "conductor": "Joachim Wendland",
+          "program": [
+            {
+              "title": "Appalachian Overture",
+              "composers": [
+                "James Barnes"
+              ]
+            },
+            {
+              "title": "Rikudim",
+              "composers": [
+                "Jan van der Roost"
+              ]
+            },
+            {
+              "title": "A window to the world",
+              "composers": [
+                "Fritz Neuböck"
+              ]
+            },
+            {
+              "title": "Joropo",
+              "composers": [
+                "Maises Maleira"
+              ],
+              "arrangers": [
+                "Johan de Meij"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "2016-12-04-adventskonzert",
       "category": "Adventskonzert",
       "location": "kirche",
