@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orte",
+  "description": "Veranstaltungsorte, auf die Termine und Konzerte mit ihrem Schlüssel verweisen",
+  "type": "object",
+  "required": ["locations"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "locations": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "address"],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Name des Orts, wie er auf der Seite steht"
+          },
+          "address": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Adresse des Orts"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Optionaler Text, mit dem Termine den Ort anzeigen (Standard: Name, Adresse). Kalenderdateien enthalten immer Name und Adresse."
+          },
+          "geo": {
+            "type": "object",
+            "description": "Optionale Koordinaten (WGS 84) für einen genauen Kartenlink mit Markierung. Mit zoom wird nur der Kartenausschnitt ohne Markierung geöffnet (für Gebiete wie ganz Wollbach). Ohne geo wird auf OpenStreetMap nach Name und Adresse gesucht.",
+            "required": ["lat", "lon"],
+            "properties": {
+              "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+              "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+              "zoom": { "type": "integer", "minimum": 1, "maximum": 19 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -52,12 +52,6 @@
   {{- $description = printf "%s: %s" $concert.category . -}}
 {{- end -}}
 
-{{- $location := dict
-  "@type" "Place"
-  "name" $concert.location.name
-  "address" $concert.location.address
--}}
-
 {{- $events := slice -}}
 {{- range $dates -}}
   {{- $events = $events | append (dict
@@ -67,7 +61,7 @@
     "url" $.url
     "startDate" .
     "endDate" .
-    "location" $location
+    "location" $concert.location.place
     "performer" ($performers | append $soloists)
     "workPerformed" $works
   ) -}}

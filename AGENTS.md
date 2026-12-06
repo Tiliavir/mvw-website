@@ -243,6 +243,12 @@ Konzerte and Rückblick are year archives: `partials/year-archive.html` takes en
 Konzerte normalise each concert once in `konzerte/concert.html` (name, parsed dates, year, keywords, all soloists);
 `konzerte/entry.html` and `konzerte/jsonld.html` (schema.org) only render that.
 
+### Locations
+Venues live once in `data/locations.json` (name, address, optional `label` for Termine and `geo`; with `zoom` for an area, without a pin).
+Termine (`location`) and Konzerte (`location`, `dates` next to it) reference a venue by its key. `partials/location.html`
+resolves a key to name, address, OpenStreetMap link, `point` (a pin, not an area) and a schema.org `Place`; an unknown
+key fails the build. Used by `termine/events.html`, `konzerte/concert.html` and the footer.
+
 ### Adding Images
 Optimize images before adding to the site:
 ```bash

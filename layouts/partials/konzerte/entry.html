@@ -7,7 +7,7 @@
   {{ end }}
 </h2>
 
-<span class="location">{{ .location.name }}</span>
+<a class="location unstyled" href="{{ .location.map }}" target="_blank" rel="noopener" title="Ort auf OpenStreetMap anzeigen">{{ .location.name }}</a>
 
 <ul class="dates">
   {{- range .dates -}}
