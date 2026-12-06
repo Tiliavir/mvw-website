@@ -1,4 +1,4 @@
-{{- /* Flat, chronologically sorted list of all Termine with parsed times (time-range.html), slug, links and calendar file. Field types and ranges are checked against termine.schema.json (npm run validate:data); only rules across fields or files are checked here. */ -}}
+{{- /* Flat, chronologically sorted list of all Termine with parsed times (time-range.html), slug, location (location.html), links and calendar file. Field types and ranges are checked against termine.schema.json (npm run validate:data); only rules across fields or files are checked here. */ -}}
 {{- $termine := site.GetPage "/aktuelles/termine" -}}
 {{- $data := ($termine.Resources.GetMatch "termine.json" | transform.Unmarshal).termine -}}
 {{- $events := slice -}}
@@ -24,18 +24,11 @@
         {{- errorf "Termin %q: page %q not found" $title . -}}
       {{- end -}}
     {{- end -}}
-    {{- $map := printf "https://www.openstreetmap.org/search?query=%s" (printf "%s, %s" .location.name .location.address | urlquery) -}}
-    {{- with .location.geo -}}
-      {{- if isset . "zoom" -}}
-        {{- $map = printf "https://www.openstreetmap.org/#map=%v/%v/%v" .zoom .lat .lon -}}
-      {{- else -}}
-        {{- $map = printf "https://www.openstreetmap.org/?mlat=%v&mlon=%v#map=18/%v/%v" .lat .lon .lat .lon -}}
-      {{- end -}}
-    {{- end -}}
+    {{- $location := partialCached "location.html" .location .location -}}
     {{- $event := dict
       "title" .title
       "year" $year
-      "location" .location
+      "location" $location
       "description" .description
       "start" $start
       "end" $range.end
@@ -43,8 +36,6 @@
       "endHasTime" $range.endHasTime
       "slug" $slug
       "page" $page
-      "map" $map
-      "point" (and (isset .location "geo") (not (isset .location.geo "zoom")))
     -}}
     {{- $ics := resources.FromString (printf "aktuelles/termine/kalender/%s.ics" $slug) (partial "termine/calendar.html" (slice $event)) -}}
     {{- $events = $events | append (merge $event (dict "ics" $ics)) -}}

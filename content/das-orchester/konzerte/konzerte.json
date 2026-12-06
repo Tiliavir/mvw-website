@@ -4,13 +4,10 @@
     {
       "category": "Jahreskonzert",
       "title": "Die Urgewalten",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "1999-01-16"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "1999-01-16"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -76,13 +73,10 @@
     {
       "category": "Jahreskonzert",
       "title": "On Broadway",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2000-01-15"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2000-01-15"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -126,13 +120,10 @@
     {
       "category": "Jahreskonzert",
       "title": "Das Meer",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2001-01-20"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2001-01-20"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -196,13 +187,10 @@
     {
       "category": "Jahreskonzert",
       "title": "... von Brettern, die die Welt bedeuten",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2002-01-19"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2002-01-19"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -265,13 +253,10 @@
     {
       "category": "Jahreskonzert",
       "title": "Pilatus, Berg der Drachen",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2003-01-18"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2003-01-18"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -358,13 +343,10 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2004-01-17"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2004-01-17"
+      ],
       "title": "New York, New York",
       "parts": [
         {
@@ -471,13 +453,10 @@
     {
       "category": "Jahreskonzert",
       "title": "Ungarn",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2005-01-22"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2005-01-22"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -508,13 +487,10 @@
     {
       "category": "Jahreskonzert",
       "title": "Best of 10 Years",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2006-01-21"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2006-01-21"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -562,13 +538,10 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2008-01-19"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2008-01-19"
+      ],
       "title": "Feel Blue",
       "parts": [
         {
@@ -624,13 +597,10 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2009-01-17"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2009-01-17"
+      ],
       "title": "'Mi voz se hizo viento para llegar a su oido' - Pablo Neruda",
       "parts": [
         {
@@ -693,13 +663,10 @@
     },
     {
       "category": "Kirchenkonzert",
-      "location": {
-        "name": "Kirche Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2009-04-09"
-        ]
-      },
+      "location": "kirche",
+      "dates": [
+        "2009-04-09"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -763,13 +730,10 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2010-01-23"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2010-01-23"
+      ],
       "title": "Klang Licht Raum",
       "subtitle": "Lichtklänge, Raumlichter, Klangräume … eine Inszenierung",
       "parts": [
@@ -831,13 +795,10 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2011-01-22"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2011-01-22"
+      ],
       "title": "Let's face the music and dance",
       "parts": [
         {
@@ -979,13 +940,10 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2012-01-21"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2012-01-21"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -1048,13 +1006,10 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2013-01-19"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2013-01-19"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -1160,13 +1115,10 @@
     },
     {
       "category": "Kirchenkonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2013-04-12"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2013-04-12"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Jugendorchester Wollbach",
@@ -1247,13 +1199,10 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2014-01-18"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2014-01-18"
+      ],
       "title": "Thema: Brasilien / Südamerika",
       "parts": [
         {
@@ -1326,14 +1275,11 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2015-01-23",
-          "2015-01-24"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2015-01-23",
+        "2015-01-24"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -1368,14 +1314,11 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2016-01-22",
-          "2016-01-23"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2016-01-22",
+        "2016-01-23"
+      ],
       "title": "Still Feeling Good",
       "parts": [
         {
@@ -1606,13 +1549,10 @@
     },
     {
       "category": "Kirchenkonzert",
-      "location": {
-        "name": "evangelische Stadtkirche Kandern",
-        "address": "79400 Kandern, Deutschland",
-        "dates": [
-          "2016-05-08"
-        ]
-      },
+      "location": "stadtkirche-kandern",
+      "dates": [
+        "2016-05-08"
+      ],
       "title": "Jubiläums-Doppelkonzert",
       "parts": [
         {
@@ -1680,13 +1620,10 @@
     },
     {
       "category": "Adventskonzert",
-      "location": {
-        "name": "Kirche Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2016-12-04"
-        ]
-      },
+      "location": "kirche",
+      "dates": [
+        "2016-12-04"
+      ],
       "title": "Benefiz Adventskonzert",
       "subtitle": "veranstaltet vom Lions Club Lörrach",
       "parts": [
@@ -1805,14 +1742,11 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2017-01-27",
-          "2017-01-28"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2017-01-27",
+        "2017-01-28"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -1942,13 +1876,10 @@
     },
     {
       "category": "Frühlingskonzert",
-      "location": {
-        "name": "Le Triangle, Huningue",
-        "address": "Huningue, Frankreich",
-        "dates": [
-          "2017-04-02"
-        ]
-      },
+      "location": "le-triangle",
+      "dates": [
+        "2017-04-02"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Stadtmusik Hüningen",
@@ -2074,14 +2005,11 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2018-01-26",
-          "2018-01-27"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2018-01-26",
+        "2018-01-27"
+      ],
       "title": "Barock Konzert",
       "parts": [
         {
@@ -2161,14 +2089,11 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2019-01-25",
-          "2019-01-26"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2019-01-25",
+        "2019-01-26"
+      ],
       "title": "Space Odyssey",
       "subtitle": "Eine musikalische Reise durch das Universum",
       "parts": [
@@ -2281,13 +2206,10 @@
     {
       "category": "Konzert",
       "title": "Forsthof Open-Air",
-      "location": {
-        "name": "Forsthof Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2019-06-22"
-        ]
-      },
+      "location": "forsthof",
+      "dates": [
+        "2019-06-22"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -2377,14 +2299,11 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2020-01-31",
-          "2020-02-01"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2020-01-31",
+        "2020-02-01"
+      ],
       "title": "BTHVN",
       "subtitle": "250 Jahre Ludwig van Beethoven",
       "parts": [
@@ -2480,14 +2399,11 @@
     },
     {
       "category": "Jahreskonzert",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2022-03-11",
-          "2022-03-12"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2022-03-11",
+        "2022-03-12"
+      ],
       "title": "Metropolis",
       "parts": [
         {
@@ -2528,13 +2444,10 @@
     {
       "category": "Konzert",
       "title": "Open-Air",
-      "location": {
-        "name": "Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2022-06-25"
-        ]
-      },
+      "location": "wollbach",
+      "dates": [
+        "2022-06-25"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -2619,15 +2532,12 @@
     {
       "category": "Jahreskonzert",
       "title": "ROCK Symphony",
-      "location": {
-        "name": "Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2023-01-26",
-          "2023-01-27",
-          "2023-01-28"
-        ]
-      },
+      "location": "wollbach",
+      "dates": [
+        "2023-01-26",
+        "2023-01-27",
+        "2023-01-28"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -2666,13 +2576,10 @@
     {
       "category": "Konzert",
       "title": "Open-Air",
-      "location": {
-        "name": "Schulhof Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2023-07-01"
-        ]
-      },
+      "location": "schulhof",
+      "dates": [
+        "2023-07-01"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -2760,14 +2667,11 @@
     {
       "category": "Jahreskonzert",
       "title": "Hör gut zu!",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2024-01-26",
-          "2024-01-27"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2024-01-26",
+        "2024-01-27"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -2849,13 +2753,10 @@
     {
       "category": "Konzert",
       "title": "Wollbach Open-Air",
-      "location": {
-        "name": "Schulhof Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2024-07-06"
-        ]
-      },
+      "location": "schulhof",
+      "dates": [
+        "2024-07-06"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -3113,14 +3014,11 @@
     {
       "category": "Jahreskonzert",
       "title": "Leinen los!",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2025-01-31",
-          "2025-02-01"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2025-01-31",
+        "2025-02-01"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -3176,13 +3074,10 @@
       "category": "Konzert",
       "title": "Wollbach Open-Air",
       "subtitle": "",
-      "location": {
-        "name": "Schulhof Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2025-07-05"
-        ]
-      },
+      "location": "schulhof",
+      "dates": [
+        "2025-07-05"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -3314,13 +3209,10 @@
       "category": "Platzkonzert",
       "title": "Summerstage Freiburg",
       "subtitle": "Open-Air vor dem Theater Freiburg",
-      "location": {
-        "name": "Theaterplatz Freiburg",
-        "address": "Freiburg im Breisgau, Deutschland",
-        "dates": [
-          "2025-07-11"
-        ]
-      },
+      "location": "theaterplatz-freiburg",
+      "dates": [
+        "2025-07-11"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -3407,16 +3299,13 @@
     {
       "category": "Jahreskonzert",
       "title": "Let the Good Times Roll!",
-      "location": {
-        "name": "Kandertalhalle Wollbach",
-        "address": "Schulstraße 12, 79400 Kandern, Deutschland",
-        "dates": [
-          "2026-01-24",
-          "2026-01-25",
-          "2026-01-31",
-          "2026-02-01"
-        ]
-      },
+      "location": "kandertalhalle",
+      "dates": [
+        "2026-01-24",
+        "2026-01-25",
+        "2026-01-31",
+        "2026-02-01"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
@@ -3588,13 +3477,10 @@
     {
       "category": "Konzert",
       "title": "Open-Air 2026",
-      "location": {
-        "name": "Schulhof Wollbach",
-        "address": "Wollbach, 79400 Kandern, Deutschland",
-        "dates": [
-          "2026-07-04"
-        ]
-      },
+      "location": "schulhof",
+      "dates": [
+        "2026-07-04"
+      ],
       "parts": [
         {
           "orchestraOrEnsemble": "Musikverein Wollbach 1866 e.V.",
