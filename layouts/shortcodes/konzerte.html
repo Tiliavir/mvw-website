@@ -1,17 +1,19 @@
 {{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/konzerte.scss")) -}}
 {{ with (.Page.Resources.GetMatch "konzerte.json" | transform.Unmarshal).konzerte }}
 
+{{ $links := partialCached "konzert-rueckblick.html" . "konzert-rueckblick" }}
 {{ $entries := slice }}
 {{ $events := slice }}
 {{ range . }}
-  {{ $concert := partial "konzerte/concert.html" . }}
+  {{ $concert := merge (partial "konzerte/concert.html" .) (dict "rueckblicke" (index $links.rueckblicke .id)) }}
   {{ $entries = $entries | append (dict
+    "id" $concert.id
     "year" $concert.year
     "keywords" $concert.keywords
     "class" "konzert"
     "html" (partial "konzerte/entry.html" $concert)
   ) }}
-  {{ $events = $events | append (partial "konzerte/jsonld.html" (dict "concert" $concert "url" (printf "%s#%d" $.Page.Permalink $concert.year))) }}
+  {{ $events = $events | append (partial "konzerte/jsonld.html" (dict "concert" $concert "url" (printf "%s#%s" $.Page.Permalink $concert.id))) }}
 {{ end }}
 
 {{ partial "year-archive.html" (dict "page" $.Page "entries" $entries "selector" true) }}

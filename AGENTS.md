@@ -243,6 +243,13 @@ Konzerte and Rückblick are year archives: `partials/year-archive.html` takes en
 Konzerte normalise each concert once in `konzerte/concert.html` (name, parsed dates, year, keywords, all soloists);
 `konzerte/entry.html` and `konzerte/jsonld.html` (schema.org) only render that.
 
+### Konzerte and Rückblick
+Each concert has a stable `id` in `konzerte.json` (first date and category, e.g. `2026-01-24-jahreskonzert`); a Rückblick
+entry names its concert with `konzert`. `partials/konzert-rueckblick.html` reads both files once and returns concert URLs,
+the Rückblick entries per concert and the anchor of every Rückblick entry; an unknown or duplicate id fails the build.
+Concerts link to their Rückblick entries, Rückblick entries to the concert's program. Year-archive entries carry their
+anchor as `id`, so a link to it opens the right year (`ts/year-archive.ts`).
+
 ### Locations
 Venues live once in `data/locations.json` (name, address, optional `label` for Termine and `geo`; with `zoom` for an area, without a pin).
 Termine (`location`) and Konzerte (`location`, `dates` next to it) reference a venue by its key. `partials/location.html`

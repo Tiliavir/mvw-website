@@ -1,4 +1,4 @@
-{{- /* One concert from konzerte.json, normalised once for the page (konzerte/entry.html) and JSON-LD (konzerte/jsonld.html): name, category, keywords (the category), subtitle, location (location.html), dates (parsed), dateStrings, year, parts as in the data, soloists of all pieces and movements in program order. */ -}}
+{{- /* One concert from konzerte.json, normalised once for the page (konzerte/entry.html) and JSON-LD (konzerte/jsonld.html): id, name, category, keywords (the category), subtitle, location (location.html), dates (parsed), dateStrings, year, parts as in the data, soloists of all pieces and movements in program order. */ -}}
 {{- $dates := slice -}}
 {{- range .dates -}}
   {{- $dates = $dates | append (time .) -}}
@@ -17,6 +17,7 @@
   {{- end -}}
 {{- end -}}
 {{- return dict
+  "id" .id
   "name" (default .category .title)
   "category" .category
   "keywords" $keywords

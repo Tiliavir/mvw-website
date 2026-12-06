@@ -10,8 +10,13 @@
       "description": "Alle Konzerte",
       "items": {
         "type": "object",
-        "required": ["category", "location", "dates", "parts"],
+        "required": ["id", "category", "location", "dates", "parts"],
         "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+            "description": "Eindeutiger, stabiler Schlüssel (erstes Datum und Art, z. B. 2026-01-24-jahreskonzert): Anker auf der Konzertseite, Ziel von konzert im Rückblick"
+          },
           "category": {
             "type": "string",
             "enum": [

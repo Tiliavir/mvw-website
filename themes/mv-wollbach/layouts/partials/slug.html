@@ -1,0 +1,3 @@
+{{- /* URL-safe slug of a text: lower case, German umlauts and ß transliterated, then urlize. */ -}}
+{{- $text := lower . | replaceRE "ä" "ae" | replaceRE "ö" "oe" | replaceRE "ü" "ue" | replaceRE "ß" "ss" -}}
+{{- return urlize $text -}}

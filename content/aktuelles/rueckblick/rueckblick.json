@@ -5,6 +5,7 @@
       {
         "starttime": "2026-07-04",
         "title": "Wollbach Open-Air",
+        "konzert": "2026-07-04-konzert",
         "content": "Auf dem Schulhof in Wollbach.",
         "images": [],
         "keywords": [
@@ -15,6 +16,7 @@
       },
       {
         "title": "Jahreskonzert: 'Let The Good Times Roll!'",
+        "konzert": "2026-01-24-jahreskonzert",
         "starttime": "2026-01-24",
         "endtime": "2026-02-01",
         "content": "Am 24., 25. und 31. Januar und am 1. Februar 2026 präsentierte der Musikverein Wollbach sein Jahreskonzert unter dem Motto 'Let The Good Times Roll!' in der Kandertalhalle.",
@@ -67,6 +69,7 @@
       {
         "starttime": "2025-07-11",
         "title": "Summerstage Freiburg",
+        "konzert": "2025-07-11-platzkonzert",
         "content": "Open-Air vor dem Theater Freiburg.",
         "keywords": [
           "Platzkonzert",
@@ -77,6 +80,7 @@
       {
         "starttime": "2025-07-05",
         "title": "Wollbach Open-Air",
+        "konzert": "2025-07-05-konzert",
         "content": "Auf dem Schulhof in Wollbach.",
         "keywords": [
           "Open-Air",
@@ -112,6 +116,7 @@
       },
       {
         "title": "Jahreskonzert: 'Leinen los! Inselzauber und Piratenklänge'",
+        "konzert": "2025-01-31-jahreskonzert",
         "starttime": "2025-01-31",
         "endtime": "2025-02-01",
         "content": "Am 31. Januar und 1. Februar 2025 präsentierte der Musikverein Wollbach sein Jahreskonzert unter dem Motto 'Leinen los! Inselzauber und Piratenklänge' in der Kandertalhalle. Die Halle war thematisch als Piratenwelt gestaltet, inklusive beleuchtetem Steg, Schatztruhen und einem Piratenchor. Das Orchester, unter der Leitung von Dirigent Oliver Hauser, nahm das Publikum mit auf eine musikalische Reise über die Weltmeere mit Stücken wie 'The Seafarer', 'Devil’s Island', 'Island of Light', 'Cabo Verde' und 'At World’s End'. Das Konzert war bereits nach zwei Stunden ausverkauft und endete mit stehenden Ovationen.",
@@ -178,6 +183,7 @@
           "Konzert"
         ],
         "title": "Wollbach Open-Air",
+        "konzert": "2024-07-06-konzert",
         "starttime": "2024-07-06",
         "content": "Gut 800 Besucher kamen zum fünften Open-Air-Konzert des Musikvereins Wollbach. Trotz Regens blieb die Stimmung ausgelassen: Bereits am Eingang wurden Regenponchos verteilt. Mit Liedern wie „Candyman“, „A Kind of Magic“, „Hit the Road Jack“ oder „The Amazing Abba Collection“ begeisterten Orchester und Gesangsensemble unter der Leitung von Oliver Hauser das Publikum. Technik, Licht und eine große Videowand sorgten für ein professionelles Konzert-Erlebnis. Höhepunkt war ein Regenbogen zur Konzertmitte – gefolgt von einem regenfreien zweiten Teil.",
         "berichte": [
@@ -218,6 +224,7 @@
           "Jahreskonzert"
         ],
         "title": "Jahreskonzert: 'Hör gut zu!'",
+        "konzert": "2024-01-26-jahreskonzert",
         "starttime": "2024-01-26",
         "endtime": "2024-01-28",
         "content": "Beim Jahreskonzert 2024 führte der Musikverein Wollbach durch ein musikalisches Märchenprogramm. Unter anderem erklangen Vertonungen von 'Rotkäppchen', 'Rumpelstilzchen', 'Dornröschen', 'Pinocchio', 'Karneval der Tiere', 'Arche Noah' und 'Max und Moritz'. Erzählt wurden die Geschichten von Lena und Ekkehard Bierl sowie Sängerinnen wie Anuschka LaVecchia und Christina de Groote. Dirigent Oliver Hauser forderte Höchstleistung von seinem Orchester – Lichtshow und Bühnenbild sorgten für zusätzliche Atmosphäre.",
@@ -261,6 +268,7 @@
           "Konzert"
         ],
         "title": "Wollbach Open-Air",
+        "konzert": "2023-07-01-konzert",
         "starttime": "2023-07-01",
         "content": "Das Wollbach Open-Air des Musikvereins begeistert mit hervorragender Stimmung und einem vielfältigen Programm. Trotz Regen kommen etwa 800 Besucherinnen und Besucher und genießen die Festival-Atmosphäre.",
         "berichte": [
@@ -296,6 +304,7 @@
           "Jahreskonzert"
         ],
         "title": "Jahreskonzert: 'Rock Symphony'",
+        "konzert": "2023-01-26-jahreskonzert",
         "starttime": "2023-01-26",
         "endtime": "2023-01-28",
         "content": "",
@@ -342,6 +351,7 @@
           "Konzert"
         ],
         "title": "Wollbach Open-Air",
+        "konzert": "2022-06-25-konzert",
         "starttime": "2022-06-25",
         "endtime": "2022-06-25",
         "content": "",
@@ -385,6 +395,7 @@
           "Jahreskonzert"
         ],
         "title": "Jahreskonzert 'Metropolis'",
+        "konzert": "2022-03-11-jahreskonzert",
         "starttime": "2022-03-11",
         "endtime": "2022-03-12",
         "content": "Die Kandertalhalle wurde zum Kinosaal und wir begleiteten musikalisch den Stummfilm Metropolis von 1927. Bedingt durch die Pandemie verschoben von 2021 und zwei Monate später als üblich.",
@@ -462,6 +473,7 @@
           "Jahreskonzert"
         ],
         "title": "Jahreskonzert 'BTHVN' - 250 Jahre Beethoven",
+        "konzert": "2020-01-31-jahreskonzert",
         "starttime": "2020-01-31",
         "endtime": "2020-02-01",
         "berichte": [
@@ -563,6 +575,7 @@
         ],
         "starttime": "2019-06-22",
         "title": "Forsthof Open-Air",
+        "konzert": "2019-06-22-konzert",
         "content": "Am 22. Juni 2019 fand unsere Premiere des Forsthof Open Air statt. Auch dieses Jahr durften wir wieder ein berauschendes Open-Air Spektakel erleben. Gleichzeitig konnten wir bei glücklicher Wetterlage den 90. Geburtstag von Manfred Wampfler feiern. Vielen Dank an unsere Freunde aus Bannwil für ihre super Unterstützung an der Bar sowie allen Angehörigen für ihre Hilfe hinter den Theken. Ein weiteres Dankeschön geht an unsere tollen Sängerinnen und Sänger die diesen Abend wieder mit ihren fantastischen Stimmen bereichert haben.",
         "berichte": [
           {
@@ -660,6 +673,7 @@
           "Jahreskonzert"
         ],
         "title": "Jahreskonzert 'Space Odyssey'",
+        "konzert": "2019-01-25-jahreskonzert",
         "starttime": "2019-01-25",
         "endtime": "2019-01-26",
         "content": "Am 25. & 26. Januar 2019 luden wir unter dem Motto „Space Odyssey – Eine musikalische Reise durchs Universum“ zu unseren diesjährigen Jahreskonzerten ein. Ein Abend rund um das Universum, die Planeten und die Sterne. Wir bedanken uns ganz herzlich bei all unseren Gästen sowie Herrn Wiederhold für spannende Einblicke in die Welt der Planeten.",
@@ -1005,6 +1019,7 @@
         "starttime": "2018-01-26",
         "endtime": "2018-01-27",
         "title": "Jahreskonzert",
+        "konzert": "2018-01-26-jahreskonzert",
         "content": "Am freitag den 26. und Samstag den 27. Januar veranstaltete der Musikverein sein Jahreskonzert, dass diesmal im Rahmen des Barock aufgeführt wurde. Mit Stücken von Bach, Händel, Susato oder auch 'Der gestiefelten Kater' von Cesarini der zwar nicht aus dieser Zeit stammt aber von selbiger erzählt.",
         "keywords": [
           "Konzert",
@@ -1192,6 +1207,7 @@
       {
         "starttime": "2017-04-02",
         "title": "Frühlings-Doppelkonzert mit der Stadtmusik Hüningen",
+        "konzert": "2017-04-02-fruehlingskonzert",
         "content": "Das Doppelkonzert mit der Stadtmusik Hüningen im Triangle in Hüngingen war ein voller Erfolg und schöner Konzertnachmittag für den wir uns auch an dieser Stelle ganz herzlich bedanken möchten.",
         "keywords": [
           "Konzert"
@@ -1246,6 +1262,7 @@
         "starttime": "2017-01-27",
         "endtime": "2017-01-28",
         "title": "Jahreskonzert mit Solisten",
+        "konzert": "2017-01-27-jahreskonzert",
         "content": "Am Freitag den 27. und Samstag den 28. Januar veranstalteten wir unser alljährliches Jahreskonzert in der Kandertalhalle in Wollbach. Unter dem Titel [Jahreskonzert mit Solisten](/blog/2017-jahreskonzert/) präsentierten einige junge Musiker ihr Können.",
         "keywords": [
           "Konzert",
@@ -1276,6 +1293,7 @@
       {
         "starttime": "2016-12-04",
         "title": "Benefiz Advents Konzert",
+        "konzert": "2016-12-04-adventskonzert",
         "content": "Mit dem Lions Club als Veranstalter spielten wir ein [Benefiz Advents Konzert](/blog/2016-adventskonzert/) in der Kirche in Wollbach bei dem das Jugendorchester und mehrere kleine Ensembles zu hören waren.",
         "keywords": [
           "Konzert"
@@ -1481,6 +1499,7 @@
       {
         "starttime": "2016-05-08",
         "title": "Kirchenkonzert",
+        "konzert": "2016-05-08-kirchenkonzert",
         "content": "Zusammen mit dem Verbandsjugendorchester Hochrhein gaben wir am 08. Mai unser [Jubiläums-Doppelkonzert](/blog/2016-kirchenkonzert/) in der evangelischen Stadtkirche Kandern.",
         "images": [
           {
@@ -1560,6 +1579,7 @@
         "endtime": "2016-01-23",
         "content": "Unter dem Motto ['Still Feeling Good'](/blog/2016-jahreskonzert/) gaben wir unser Jubiläumskonzert am Freitag und Samstag Abend bei toller Atmosphäre und ausverkaufter Halle.",
         "title": "Jahreskonzert",
+        "konzert": "2016-01-22-jahreskonzert",
         "keywords": [
           "Konzert",
           "Jahreskonzert"
@@ -1827,6 +1847,7 @@
         "starttime": "2015-01-23",
         "endtime": "2015-01-24",
         "title": "Jahreskonzert",
+        "konzert": "2015-01-23-jahreskonzert",
         "images": [
           {
             "caption": "Der Musikverein Wollbach vor dem Jahreskonzert 2015",
@@ -1942,6 +1963,7 @@
       {
         "starttime": "2014-01-18",
         "title": "Jahreskonzert",
+        "konzert": "2014-01-18-jahreskonzert",
         "content": "[Flyer des Jahreskonzertes 2014](/files/flyer/14_konzert.pdf)",
         "images": [
           {
@@ -2002,6 +2024,7 @@
       {
         "starttime": "2013-04-12",
         "title": "Kirchenkonzert",
+        "konzert": "2013-04-12-kirchenkonzert",
         "content": "[Flyer des Kirchenkonzertes 2013](/files/flyer/13_kirchenkonzert.pdf)",
         "keywords": [
           "Konzert"
@@ -2021,6 +2044,7 @@
       {
         "starttime": "2013-01-19",
         "title": "Jahreskonzert",
+        "konzert": "2013-01-19-jahreskonzert",
         "content": "[Flyer des Jahreskonzertes 2013](/files/flyer/13_konzert.pdf)",
         "images": [
           {
@@ -2091,6 +2115,7 @@
           }
         ],
         "title": "Jahreskonzert",
+        "konzert": "2012-01-21-jahreskonzert",
         "keywords": [
           "Jahreskonzert",
           "Konzert"
@@ -2142,6 +2167,7 @@
       {
         "starttime": "2011-01-22",
         "title": "Jahreskonzert \"Let´s face the music and dance\"",
+        "konzert": "2011-01-22-jahreskonzert",
         "content": "[Flyer des Jahreskonzertes 2011](/files/flyer/11_jahreskonzert_vor.png), [Programm des Jahreskonzertes 2011](/files/flyer/11_jahreskonzert_rueck.png)<br />Mit einem tollen Jahreskonzert konnten wir wieder die Zuhörerinnen und Zuhörer in der Kandertalhalle in Wollbach begeistern. Mit fetzigen Stücken wie \"Fellin´ good\", \"Let´s call the whole thing off\", \"The way we where\", \"Colours of the wind\" und \"Against all odds\" konnten wir unsere Zuhörer wieder restlos begeistern.<br />Wir möchten uns herzlich bei unseren Gesangs-Solisten Anuschka, Daniel, Diana, Olli, Jutta & Ralf bedanken, sowie bei unserem Altsaxofon-Solisten Klaus Fischer für ihre tollen Einlagen. Großen Dank an die tolle Begleitung unserer Streicher. Danke auch allen Helferinnen und Helfer. Erwähnen möchten wir auch Sebastian Röser und Johannes Krey, die das Konzert mit tollen Lichteffekten umrahmt haben, sowie unseren Dirigenten Olli Hauser, der wieder einmal mit einer fantastischen Idee ein tolles Konzert auf die Beine gestellt hat.",
         "images": [
           {
@@ -2279,6 +2305,7 @@
       {
         "starttime": "2010-01-23",
         "title": "Jahreskonzert",
+        "konzert": "2010-01-23-jahreskonzert",
         "content": "[Flyer des Jahreskonzertes 2010](/files/flyer/10_konzert.pdf)<br />",
         "images": [
           {
@@ -2384,6 +2411,7 @@
       {
         "starttime": "2009-04-09",
         "title": "Kirchenkonzert",
+        "konzert": "2009-04-09-kirchenkonzert",
         "content": "[Flyer zum Kirchenkonzert 2009](/files/flyer/09_kirchenkonzert.pdf)<br />Mit einem etwas anderen Programm konnte dem begeisterten Publikum ein tolles Konzert in der tollen Akustik der Wollbacher Kirche geboten werden.",
         "keywords": [
           "Konzert",
@@ -2445,6 +2473,7 @@
         "starttime": "2009-01-17",
         "content": "[Flyer zum Jahreskonzert 2009](/files/flyer/09_konzert.pdf)<br />Mit spanischen Originalwerken und der Uraufführung \"Don Quixote\" konnte das Aktivorchester des Musikvereins Wollbach dem Publikum wieder einmal ein anspruchsvolles und besonderes Konzertprogramm darbieten. Ein Dankeschön geht an den Sprecher Ekkehard Bierl, der die Textpassagen zum Stück \"Don Quixote\" so gekonnt übernommen hat, sowie an Sandra Schilinger, die mit ihrer Tanzeinlage das Werk \"Cordoba\" untermalt hat.",
         "title": "Jahreskonzert 2009",
+        "konzert": "2009-01-17-jahreskonzert",
         "keywords": [
           "Konzert",
           "Jahreskonzert"
@@ -2592,6 +2621,7 @@
       {
         "starttime": "2008-01-19",
         "title": "Jahreskonzert",
+        "konzert": "2008-01-19-jahreskonzert",
         "content": "Unser Jahreskonzert fand in der Kandertalhalle in Wollbach unter dem Motto \"Feel Blue\" statt.",
         "images": [
           {
