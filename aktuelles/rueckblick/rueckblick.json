@@ -6,13 +6,31 @@
         "starttime": "2026-07-04",
         "title": "Wollbach Open-Air",
         "konzert": "2026-07-04-konzert",
-        "content": "Auf dem Schulhof in Wollbach.",
+        "content": "Bei bestem Sommerwetter feierten rund 880 Gäste mit uns auf dem Schulhof in Wollbach. Orchester und Gesangsensemble mit Christina de Groote, Raija Kuckuk, Anuschka Wagner, Damaris Arnold und Alexander Gottstein spielten unter der Leitung von Oliver Hauser einen Abend voller Rock, Pop, Latin und Schlager – es wurde getanzt und mitgesungen. Herzlichen Dank an alle Gäste, Helferinnen und Helfer!",
         "images": [],
         "keywords": [
           "Open-Air",
           "Konzert"
         ],
-        "berichte": []
+        "berichte": [
+          {
+            "title": "Große Party beim Musikverein Wollbach",
+            "date": "2026-07-06",
+            "hasDescription": true,
+            "srcTitle": "BZ",
+            "srcUrl": "https://www.badische-zeitung.de/",
+            "url": "https://www.badische-zeitung.de/grosse-party-beim-musikverein-wollbach"
+          },
+          {
+            "title": "Wollbach Open Air: Großer Konzertabend, großer Applaus",
+            "date": "2026-07-06",
+            "hasDescription": true,
+            "hasPicture": true,
+            "srcTitle": "Schwarzwälder Bote",
+            "srcUrl": "https://www.schwarzwaelder-bote.de/",
+            "url": "https://www.schwarzwaelder-bote.de/lokales/weil-am-rhein-rebland/wollbach-open-air-grosser-konzertabend-grosser-applaus-79270093.html"
+          }
+        ]
       },
       {
         "title": "Jahreskonzert: 'Let The Good Times Roll!'",
