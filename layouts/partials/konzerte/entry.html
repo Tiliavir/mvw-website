@@ -1,4 +1,4 @@
-{{- /* Markup of one concert (normalised by konzerte/concert.html) in the Konzerte year archive. */ -}}
+{{- /* Markup of one concert (normalised by konzerte/concert.html, plus rueckblicke from konzert-rueckblick.html) in the Konzerte year archive. */ -}}
 {{ partial "year-archive/keywords.html" (dict "keywords" .keywords "visible" false) }}
 
 <h2 class="title">{{ .name }}
@@ -14,6 +14,13 @@
     <li>{{ .Day }}. {{ index hugo.Data.monate (printf "%d" .Month) }} {{ .Year }}</li>
   {{- end -}}
 </ul>
+
+{{ with .rueckblicke }}
+  <p class="rueckblick-links">
+    Rückblick:
+    {{ range $i, $link := . }}{{ if $i }}, {{ end }}<a href="{{ $link.url }}">{{ $link.title }}</a>{{ end }}
+  </p>
+{{ end }}
 
 {{ with .parts }}
   <ul class="parts">

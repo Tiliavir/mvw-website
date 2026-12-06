@@ -2,6 +2,7 @@
   "$schema": "konzerte.schema.json",
   "konzerte": [
     {
+      "id": "1999-01-16-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "Die Urgewalten",
       "location": "kandertalhalle",
@@ -71,6 +72,7 @@
       ]
     },
     {
+      "id": "2000-01-15-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "On Broadway",
       "location": "kandertalhalle",
@@ -118,6 +120,7 @@
       ]
     },
     {
+      "id": "2001-01-20-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "Das Meer",
       "location": "kandertalhalle",
@@ -185,6 +188,7 @@
       ]
     },
     {
+      "id": "2002-01-19-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "... von Brettern, die die Welt bedeuten",
       "location": "kandertalhalle",
@@ -251,6 +255,7 @@
       ]
     },
     {
+      "id": "2003-01-18-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "Pilatus, Berg der Drachen",
       "location": "kandertalhalle",
@@ -342,6 +347,7 @@
       ]
     },
     {
+      "id": "2004-01-17-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -451,6 +457,7 @@
       ]
     },
     {
+      "id": "2005-01-22-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "Ungarn",
       "location": "kandertalhalle",
@@ -485,6 +492,7 @@
       ]
     },
     {
+      "id": "2006-01-21-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "Best of 10 Years",
       "location": "kandertalhalle",
@@ -537,6 +545,7 @@
       ]
     },
     {
+      "id": "2008-01-19-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -596,6 +605,7 @@
       ]
     },
     {
+      "id": "2009-01-17-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -662,6 +672,7 @@
       ]
     },
     {
+      "id": "2009-04-09-kirchenkonzert",
       "category": "Kirchenkonzert",
       "location": "kirche",
       "dates": [
@@ -729,6 +740,7 @@
       ]
     },
     {
+      "id": "2010-01-23-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -794,6 +806,7 @@
       ]
     },
     {
+      "id": "2011-01-22-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -939,6 +952,7 @@
       ]
     },
     {
+      "id": "2012-01-21-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -1005,6 +1019,7 @@
       ]
     },
     {
+      "id": "2013-01-19-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -1114,6 +1129,7 @@
       ]
     },
     {
+      "id": "2013-04-12-kirchenkonzert",
       "category": "Kirchenkonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -1198,6 +1214,7 @@
       ]
     },
     {
+      "id": "2014-01-18-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -1274,6 +1291,7 @@
       ]
     },
     {
+      "id": "2015-01-23-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -1313,6 +1331,7 @@
       ]
     },
     {
+      "id": "2016-01-22-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -1548,6 +1567,7 @@
       ]
     },
     {
+      "id": "2016-05-08-kirchenkonzert",
       "category": "Kirchenkonzert",
       "location": "stadtkirche-kandern",
       "dates": [
@@ -1619,6 +1639,103 @@
       ]
     },
     {
+      "id": "2016-07-09-konzert",
+      "category": "Konzert",
+      "location": "kandertalhalle",
+      "dates": [
+        "2016-07-09"
+      ],
+      "title": "Konzert des Jugendorchesters",
+      "subtitle": "Doppelkonzert mit dem Verbandsjugendorchester",
+      "parts": [
+        {
+          "orchestraOrEnsemble": "Jugendorchester Wollbach",
+          "conductor": "Michael Bierwirth",
+          "program": [
+            {
+              "title": "Soundtrack",
+              "composers": [
+                "John Williams"
+              ]
+            },
+            {
+              "title": "A Tribute to Marvin Hamlisch",
+              "composers": [
+                "Michael Brown"
+              ]
+            },
+            {
+              "title": "Highlights from Brave",
+              "composers": [
+                "Sean O´Loughlin"
+              ]
+            },
+            {
+              "title": "Of Sea and Song",
+              "composers": [
+                "Patrick Roszell"
+              ]
+            },
+            {
+              "title": "Baba Yetu",
+              "composers": [
+                "Douglas E. Wagner"
+              ]
+            },
+            {
+              "title": "Runaway Baby",
+              "composers": [
+                "Bruno Mars"
+              ],
+              "arrangers": [
+                "Paul Murtha"
+              ]
+            },
+            {
+              "title": "Curtain Call",
+              "composers": [
+                "John Wasson"
+              ]
+            }
+          ]
+        },
+        {
+          "orchestraOrEnsemble": "Verbandsjugendorchester des Alemannischen Musikverbandes",
+          "conductor": "Joachim Wendland",
+          "program": [
+            {
+              "title": "Appalachian Overture",
+              "composers": [
+                "James Barnes"
+              ]
+            },
+            {
+              "title": "Rikudim",
+              "composers": [
+                "Jan van der Roost"
+              ]
+            },
+            {
+              "title": "A window to the world",
+              "composers": [
+                "Fritz Neuböck"
+              ]
+            },
+            {
+              "title": "Joropo",
+              "composers": [
+                "Maises Maleira"
+              ],
+              "arrangers": [
+                "Johan de Meij"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2016-12-04-adventskonzert",
       "category": "Adventskonzert",
       "location": "kirche",
       "dates": [
@@ -1741,6 +1858,7 @@
       ]
     },
     {
+      "id": "2017-01-27-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -1875,6 +1993,7 @@
       ]
     },
     {
+      "id": "2017-04-02-fruehlingskonzert",
       "category": "Frühlingskonzert",
       "location": "le-triangle",
       "dates": [
@@ -2004,6 +2123,7 @@
       ]
     },
     {
+      "id": "2018-01-26-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -2088,6 +2208,7 @@
       ]
     },
     {
+      "id": "2019-01-25-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -2204,6 +2325,7 @@
       ]
     },
     {
+      "id": "2019-06-22-konzert",
       "category": "Konzert",
       "title": "Forsthof Open-Air",
       "location": "forsthof",
@@ -2298,6 +2420,7 @@
       ]
     },
     {
+      "id": "2020-01-31-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -2398,6 +2521,7 @@
       ]
     },
     {
+      "id": "2022-03-11-jahreskonzert",
       "category": "Jahreskonzert",
       "location": "kandertalhalle",
       "dates": [
@@ -2442,6 +2566,7 @@
       ]
     },
     {
+      "id": "2022-06-25-konzert",
       "category": "Konzert",
       "title": "Open-Air",
       "location": "wollbach",
@@ -2530,6 +2655,7 @@
       ]
     },
     {
+      "id": "2023-01-26-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "ROCK Symphony",
       "location": "wollbach",
@@ -2574,6 +2700,7 @@
       ]
     },
     {
+      "id": "2023-07-01-konzert",
       "category": "Konzert",
       "title": "Open-Air",
       "location": "schulhof",
@@ -2665,6 +2792,7 @@
       ]
     },
     {
+      "id": "2024-01-26-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "Hör gut zu!",
       "location": "kandertalhalle",
@@ -2751,6 +2879,7 @@
       ]
     },
     {
+      "id": "2024-07-06-konzert",
       "category": "Konzert",
       "title": "Wollbach Open-Air",
       "location": "schulhof",
@@ -3012,6 +3141,7 @@
       ]
     },
     {
+      "id": "2025-01-31-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "Leinen los!",
       "location": "kandertalhalle",
@@ -3071,6 +3201,7 @@
       ]
     },
     {
+      "id": "2025-07-05-konzert",
       "category": "Konzert",
       "title": "Wollbach Open-Air",
       "subtitle": "",
@@ -3206,6 +3337,7 @@
       ]
     },
     {
+      "id": "2025-07-11-platzkonzert",
       "category": "Platzkonzert",
       "title": "Summerstage Freiburg",
       "subtitle": "Open-Air vor dem Theater Freiburg",
@@ -3297,6 +3429,7 @@
       ]
     },
     {
+      "id": "2026-01-24-jahreskonzert",
       "category": "Jahreskonzert",
       "title": "Let the Good Times Roll!",
       "location": "kandertalhalle",
@@ -3475,6 +3608,7 @@
       ]
     },
     {
+      "id": "2026-07-04-konzert",
       "category": "Konzert",
       "title": "Open-Air 2026",
       "location": "schulhof",

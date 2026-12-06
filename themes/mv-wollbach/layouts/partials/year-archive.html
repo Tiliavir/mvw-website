@@ -1,6 +1,7 @@
 {{- /*
   Entries grouped by year in tabs, newest year active, filterable by keyword (assets/ts/year-archive.ts).
-  (dict "page" .Page "entries" (slice (dict "year" 2025 "keywords" (slice …) "class" "…" "html" …)) "selector" true)
+  (dict "page" .Page "entries" (slice (dict "id" "…" "year" 2025 "keywords" (slice …) "class" "…" "html" …)) "selector" true)
+  id (optional): anchor of the entry; a link to it opens its year (deep link).
   Panes run oldest to newest (the order shown while filtering), tabs newest first; entries keep their order within a year. Each entry renders its own keywords with year-archive/keywords.html.
   selector: true shows all keywords as a filter above the tabs; false shows the active filter with a reset button.
 */ -}}
@@ -37,7 +38,7 @@
     <div class="tab-pane{{ if eq $year $active }} active{{ end }}" id="{{ $year }}">
     {{ range $.entries }}
       {{ if eq (int .year) $year }}
-      <div class="entry{{ with .class }} {{ . }}{{ end }}">
+      <div class="entry{{ with .class }} {{ . }}{{ end }}"{{ with .id }} id="{{ . }}"{{ end }}>
         {{ .html }}
       </div>
       {{ end }}

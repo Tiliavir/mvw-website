@@ -23,10 +23,8 @@ class YearArchive {
   }
 
   private initializeTabs(): void {
-    const id = window.location.hash.substring(1);
-    if (id.length > 0) {
-      YearArchive.setActive(id);
-    }
+    YearArchive.showHash();
+    window.addEventListener("hashchange", () => YearArchive.showHash());
 
     document.querySelectorAll<HTMLElement>(".tab").forEach((tab) => {
       tab.addEventListener("click", (e) => {
@@ -50,6 +48,22 @@ class YearArchive {
         (e.target as HTMLElement).closest(".tab-dropdown")?.classList.remove("open");
       });
     });
+  }
+
+  private static showHash(): void {
+    const id = decodeURIComponent(window.location.hash.substring(1));
+    if (id.length === 0) {
+      return;
+    }
+    const target = document.getElementById(id);
+    const pane = target?.closest<HTMLElement>(".tab-pane");
+    if (!target || !pane) {
+      return;
+    }
+    YearArchive.setActive(pane.id);
+    if (target !== pane) {
+      target.scrollIntoView();
+    }
   }
 
   private static setActive(id: string): void {

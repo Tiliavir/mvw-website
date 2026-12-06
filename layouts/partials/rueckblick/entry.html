@@ -1,5 +1,6 @@
-{{- /* Markup of one Rückblick entry in the year archive: (dict "entry" … "page" .Page). */ -}}
+{{- /* Markup of one Rückblick entry in the year archive: (dict "entry" … "page" .Page "konzert" (url from konzert-rueckblick.html, or "")). */ -}}
 {{- $page := .page -}}
+{{- $konzert := .konzert -}}
 {{- with .entry -}}
 <h2>
   {{ if .starttime }}
@@ -31,6 +32,10 @@
 {{ end }}
 
 {{ .content | markdownify }}
+
+{{ with $konzert }}
+  <p class="konzert-link"><a href="{{ .url }}">Programm des Konzerts</a></p>
+{{ end }}
 
 {{ with .berichte }}
   <div class="berichte">

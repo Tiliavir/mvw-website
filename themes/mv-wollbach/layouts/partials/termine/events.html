@@ -11,8 +11,7 @@
     {{- if ne (string $start.Year) $year -}}
       {{- errorf "Termin %q starts in %d but is listed under %s" .title $start.Year $year -}}
     {{- end -}}
-    {{- $name := lower .title | replaceRE "ä" "ae" | replaceRE "ö" "oe" | replaceRE "ü" "ue" | replaceRE "ß" "ss" -}}
-    {{- $slug := printf "%s-%s" ($start.Format "2006-01-02") (urlize $name) -}}
+    {{- $slug := printf "%s-%s" ($start.Format "2006-01-02") (partial "slug.html" .title) -}}
     {{- if in $slugs $slug -}}
       {{- errorf "Termin %q on %s is listed twice" .title ($start.Format "2006-01-02") -}}
     {{- end -}}

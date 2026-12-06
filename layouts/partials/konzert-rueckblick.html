@@ -1,0 +1,43 @@
+{{- /* Links between Konzerte and Rückblick, built once from both data files: konzerte (concert id → url), rueckblicke (concert id → slice of title, url) and anchors (year → anchor id of each Rückblick entry, in data order: start date or year plus slug of the title, -2, -3 … on repeats). A Rückblick entry names its concert with konzert; unknown or duplicate concert ids fail the build. */ -}}
+{{- $konzertePage := site.GetPage "/das-orchester/konzerte" -}}
+{{- $rueckblickPage := site.GetPage "/aktuelles/rueckblick" -}}
+{{- $konzerte := dict -}}
+{{- range ($konzertePage.Resources.GetMatch "konzerte.json" | transform.Unmarshal).konzerte -}}
+  {{- if isset $konzerte .id -}}
+    {{- errorf "Konzert id %q is used twice" .id -}}
+  {{- end -}}
+  {{- $konzerte = merge $konzerte (dict .id (dict "url" (printf "%s#%s" $konzertePage.RelPermalink .id))) -}}
+{{- end -}}
+{{- $rueckblicke := dict -}}
+{{- $anchors := dict -}}
+{{- $used := slice -}}
+{{- range $year, $records := ($rueckblickPage.Resources.GetMatch "rueckblick.json" | transform.Unmarshal).rueckblick -}}
+  {{- $yearAnchors := slice -}}
+  {{- range $records -}}
+    {{- $entry := . -}}
+    {{- $prefix := $year -}}
+    {{- with .starttime -}}
+      {{- $prefix = substr . 0 10 -}}
+    {{- end -}}
+    {{- $base := printf "%s-%s" $prefix (partial "slug.html" .title) -}}
+    {{- $anchor := $base -}}
+    {{- $n := 1 -}}
+    {{- range seq 99 -}}
+      {{- if in $used $anchor -}}
+        {{- $n = add $n 1 -}}
+        {{- $anchor = printf "%s-%d" $base $n -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $used = $used | append $anchor -}}
+    {{- $yearAnchors = $yearAnchors | append $anchor -}}
+    {{- with .konzert -}}
+      {{- if not (isset $konzerte .) -}}
+        {{- errorf "Rückblick %q: Konzert %q not found in konzerte.json" $entry.title . -}}
+      {{- end -}}
+      {{- $links := (index $rueckblicke .) | default slice -}}
+      {{- $rueckblicke = merge $rueckblicke (dict . ($links | append (dict "title" $entry.title "url" (printf "%s#%s" $rueckblickPage.RelPermalink $anchor)))) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $anchors = merge $anchors (dict $year $yearAnchors) -}}
+{{- end -}}
+{{- return dict "konzerte" $konzerte "rueckblicke" $rueckblicke "anchors" $anchors -}}

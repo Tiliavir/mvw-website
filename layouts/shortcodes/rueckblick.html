@@ -1,13 +1,19 @@
 {{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/rueckblick.scss")) -}}
 {{ with (.Page.Resources.GetMatch "rueckblick.json" | transform.Unmarshal).rueckblick }}
 
+{{ $links := partialCached "konzert-rueckblick.html" . "konzert-rueckblick" }}
 {{ $entries := slice }}
 {{ range $year, $records := . }}
-  {{ range $records }}
+  {{ range $i, $record := $records }}
+    {{ $konzert := "" }}
+    {{ with .konzert }}
+      {{ $konzert = index $links.konzerte . }}
+    {{ end }}
     {{ $entries = $entries | append (dict
+      "id" (index (index $links.anchors $year) $i)
       "year" $year
       "keywords" .keywords
-      "html" (partial "rueckblick/entry.html" (dict "entry" . "page" $.Page))
+      "html" (partial "rueckblick/entry.html" (dict "entry" . "page" $.Page "konzert" $konzert))
     ) }}
   {{ end }}
 {{ end }}
