@@ -24,6 +24,11 @@
             "minLength": 1,
             "description": "Adresse des Orts"
           },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Optionaler Text, mit dem Termine den Ort anzeigen (Standard: Name, Adresse). Kalenderdateien enthalten immer Name und Adresse."
+          },
           "geo": {
             "type": "object",
             "description": "Optionale Koordinaten (WGS 84) für einen genauen Kartenlink mit Markierung. Mit zoom wird nur der Kartenausschnitt ohne Markierung geöffnet (für Gebiete wie ganz Wollbach). Ohne geo wird auf OpenStreetMap nach Name und Adresse gesucht.",
