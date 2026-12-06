@@ -14,9 +14,10 @@
   {{- $years = $years | append .year -}}
 {{- end -}}
 
-<div class="termine-list" data-cutoff-days="{{ partial "termine/cutoff-days.html" . }}">
+<div class="termine-list" data-upcoming data-cutoff-days="{{ partial "termine/cutoff-days.html" . }}">
 {{ range uniq $years }}
   {{- $year := . }}
+  <section data-upcoming-group>
   <h2>{{ $year }}</h2>
   <table class="termine responsive banded-rows" aria-label="Termine {{ $year }}">
     <thead>
@@ -27,7 +28,7 @@
     </thead>
     <tbody>
       {{ range where $events "year" $year }}
-        <tr itemscope itemtype="http://schema.org/Event">
+        <tr itemscope itemtype="http://schema.org/Event" data-until="{{ .until.Format "2006-01-02T15:04:05Z07:00" }}">
           <td>
             {{ partial "timespan" (dict "range" . "schema" true) }}
           </td>
@@ -38,5 +39,6 @@
       {{ end }}
     </tbody>
   </table>
+  </section>
 {{ end }}
 </div>

@@ -249,6 +249,13 @@ Termine (`location`) and Konzerte (`location`, `dates` next to it) reference a v
 resolves a key to name, address, OpenStreetMap link, `point` (a pin, not an area) and a schema.org `Place`; an unknown
 key fails the build. Used by `termine/events.html`, `konzerte/concert.html` and the footer.
 
+### Upcoming Termine
+An event counts as upcoming until `termine.cutoffDays` (site param) after it is over. `termine/events.html` computes
+`until` once (the end, or the day after an end without time). The rule runs twice by necessity: at build time in
+`termine/upcoming.html` (Nächste Termine) and in the browser in `ts/termine.ts`, which reads only this contract:
+`data-upcoming` (+ `data-cutoff-days`, optional `data-limit`) on the list, `data-until` on each event,
+`data-upcoming-group` on a block (year) to hide when none of its events is shown. Microdata is for search engines only.
+
 ### Adding Images
 Optimize images before adding to the site:
 ```bash

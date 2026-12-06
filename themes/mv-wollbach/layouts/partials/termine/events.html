@@ -1,4 +1,4 @@
-{{- /* Flat, chronologically sorted list of all Termine with parsed times (time-range.html), slug, location (location.html), links and calendar file. Field types and ranges are checked against termine.schema.json (npm run validate:data); only rules across fields or files are checked here. */ -}}
+{{- /* Flat, chronologically sorted list of all Termine with parsed times (time-range.html), until (when it is over: end, or the day after an end without time), slug, location (location.html), links and calendar file. Field types and ranges are checked against termine.schema.json (npm run validate:data); only rules across fields or files are checked here. */ -}}
 {{- $termine := site.GetPage "/aktuelles/termine" -}}
 {{- $data := ($termine.Resources.GetMatch "termine.json" | transform.Unmarshal).termine -}}
 {{- $events := slice -}}
@@ -34,6 +34,7 @@
       "end" $range.end
       "allDay" $range.allDay
       "endHasTime" $range.endHasTime
+      "until" (cond $range.endHasTime $range.end ($range.end.AddDate 0 0 1))
       "slug" $slug
       "page" $page
     -}}

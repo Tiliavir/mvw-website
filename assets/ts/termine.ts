@@ -1,57 +1,50 @@
-class Appointments {
-  private static readonly eventSelector = "[itemtype='http://schema.org/Event']";
+class Upcoming {
+  private static readonly eventSelector = "[data-until]";
 
   public static initialize(): void {
-    document.querySelectorAll<HTMLElement>("[data-cutoff-days]").forEach((list) => {
-      const cutOffDate = Appointments.addDays(new Date(), -Appointments.cutoffDays(list));
-      list.querySelectorAll<HTMLElement>(Appointments.eventSelector).forEach((event) => {
-        const end = event.querySelector('meta[itemprop="endDate"]')?.getAttribute("content");
-        if (!end) {
-          throw new Error("Termin without endDate");
-        }
-        if (new Date(end) < cutOffDate) {
-          event.hidden = true;
-        }
-      });
+    const now = new Date();
+    document.querySelectorAll<HTMLElement>("[data-upcoming]").forEach((list) => Upcoming.apply(list, now));
+  }
 
-      const limit = list.dataset.limit;
-      if (limit !== undefined) {
-        const upcoming = Array.from(list.querySelectorAll<HTMLElement>(Appointments.eventSelector)).filter(
-          (event) => !event.hidden,
-        );
-        upcoming.slice(Number.parseInt(limit, 10)).forEach((event) => {
-          event.hidden = true;
-        });
-      }
+  private static isUpcoming(until: Date, now: Date, cutoffDays: number): boolean {
+    const cutoff = new Date(now);
+    cutoff.setDate(cutoff.getDate() - cutoffDays);
+    return until >= cutoff;
+  }
 
-      list.querySelectorAll<HTMLTableElement>("table").forEach((table) => {
-        const hasUpcoming = Array.from(table.querySelectorAll<HTMLElement>(Appointments.eventSelector)).some(
-          (event) => !event.hidden,
-        );
-        if (!hasUpcoming) {
-          table.hidden = true;
-          const heading = table.previousElementSibling as HTMLElement | null;
-          if (heading?.tagName === "H2") {
-            heading.hidden = true;
-          }
-        }
-      });
+  private static apply(list: HTMLElement, now: Date): void {
+    const cutoffDays = Upcoming.number(list, "cutoffDays");
+    const events = Array.from(list.querySelectorAll<HTMLElement>(Upcoming.eventSelector));
+    const upcoming = events.filter((event) => Upcoming.isUpcoming(Upcoming.until(event), now, cutoffDays));
+
+    const limit = list.dataset.limit === undefined ? upcoming.length : Upcoming.number(list, "limit");
+    const shown = new Set(upcoming.slice(0, limit));
+    events.forEach((event) => {
+      event.hidden = !shown.has(event);
+    });
+
+    list.querySelectorAll<HTMLElement>("[data-upcoming-group]").forEach((group) => {
+      group.hidden = !Array.from(group.querySelectorAll<HTMLElement>(Upcoming.eventSelector)).some(
+        (event) => !event.hidden,
+      );
     });
   }
 
-  private static cutoffDays(list: HTMLElement): number {
-    const days = Number.parseInt(list.dataset.cutoffDays ?? "", 10);
-    if (Number.isNaN(days)) {
-      throw new Error(`Invalid data-cutoff-days: ${list.dataset.cutoffDays}`);
+  private static until(event: HTMLElement): Date {
+    const until = new Date(event.dataset.until ?? "");
+    if (Number.isNaN(until.getTime())) {
+      throw new Error(`Invalid data-until: ${event.dataset.until}`);
     }
-    return days;
+    return until;
   }
 
-  private static addDays(date: Date, days: number): Date {
-    const result = new Date(date);
-    result.setDate(result.getDate() + days);
-    return result;
+  private static number(list: HTMLElement, key: "cutoffDays" | "limit"): number {
+    const value = Number.parseInt(list.dataset[key] ?? "", 10);
+    if (Number.isNaN(value)) {
+      throw new Error(`Invalid data-${key}: ${list.dataset[key]}`);
+    }
+    return value;
   }
 }
 
-document.addEventListener("DOMContentLoaded", () => Appointments.initialize());
+document.addEventListener("DOMContentLoaded", () => Upcoming.initialize());
