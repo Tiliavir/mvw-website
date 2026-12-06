@@ -1,4 +1,4 @@
-{{- /* One venue from data/locations.json by its key: name, address, geo (nil without), map (OpenStreetMap link), point (geo marks one spot, not an area with zoom) and place (schema.org Place). Unknown keys fail the build. */ -}}
+{{- /* One venue from data/locations.json by its key: name, address, label (shown in Termine: label or "name, address"), geo (nil without), map (OpenStreetMap link), point (geo marks one spot, not an area with zoom) and place (schema.org Place). Unknown keys fail the build. */ -}}
 {{- $key := . -}}
 {{- $location := index hugo.Data.locations.locations $key -}}
 {{- if not $location -}}
@@ -21,6 +21,7 @@
   "key" $key
   "name" $location.name
   "address" $location.address
+  "label" (default $label $location.label)
   "geo" $location.geo
   "map" $map
   "point" $point
