@@ -19,6 +19,11 @@
                 "type": "string",
                 "description": "Titel des Ereignisses"
               },
+              "konzert": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+                "description": "Optionale id des Konzerts in konzerte.json; verlinkt Rückblick und Konzert in beide Richtungen"
+              },
               "starttime": {
                 "type": "string",
                 "anyOf": [{ "format": "date" }, { "format": "date-time" }],
