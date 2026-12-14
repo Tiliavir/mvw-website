@@ -27,7 +27,7 @@
     "stylelint": "18.2.0",
     "stylelint-config-recommended-scss": "18.0.0",
     "typescript": "7.0.2",
-    "vnu-jar": "26.11.28"
+    "vnu-jar": "26.12.9"
   },
   "dependencies": {
     "lunr": "2.3.9",
