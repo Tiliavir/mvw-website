@@ -15,7 +15,7 @@
     "not dead"
   ],
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
+    "@biomejs/biome": "2.6.11",
     "@types/lunr": "2.3.7",
     "ajv": "8.20.0",
     "ajv-formats": "3.0.1",
@@ -27,7 +27,7 @@
     "stylelint": "18.2.0",
     "stylelint-config-recommended-scss": "18.0.0",
     "typescript": "7.0.2",
-    "vnu-jar": "26.12.9"
+    "vnu-jar": "26.12.12"
   },
   "dependencies": {
     "lunr": "2.3.9",
