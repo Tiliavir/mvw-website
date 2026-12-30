@@ -127,14 +127,17 @@ $easing: cubic-bezier(0.22, 0.8, 0.3, 1);
       bottom: $total-height;
       height: auto;
       background-color: rgba(15, 21, 34, 0);
-      transition: background-color $duration, overlay $duration allow-discrete, display $duration allow-discrete;
+      backdrop-filter: blur(0);
+      transition: background-color $duration, backdrop-filter $duration, overlay $duration allow-discrete, display $duration allow-discrete;
     }
 
     &:popover-open::backdrop {
-      background-color: rgba(15, 21, 34, 0.55);
+      background-color: rgba(15, 21, 34, 0.4);
+      backdrop-filter: blur(2px);
 
       @starting-style {
         background-color: rgba(15, 21, 34, 0);
+        backdrop-filter: blur(0);
       }
     }
 
