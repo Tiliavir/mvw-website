@@ -6,7 +6,10 @@
   Alle Termine im eigenen Kalender:
   <a href="{{ replaceRE `^https?://` `webcal://` $feed.Permalink | safeURL }}">abonnieren</a>
   oder
-  <a href="{{ $feed.RelPermalink }}" download>herunterladen</a>.
+  <a href="{{ $feed.RelPermalink }}" download>herunterladen</a>.<br/>
+  Hinweise auf unsere Veranstaltungen per E-Mail:
+  <a href="{{ hugo.Data.verein.newsletter }}" target="_blank" rel="noopener">Newsletter abonnieren</a>
+  (über den externen Dienst Mailchimp).
 </p>
 
 {{- $years := slice -}}
