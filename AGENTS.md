@@ -256,6 +256,10 @@ Termine (`location`) and Konzerte (`location`, `dates` next to it) reference a v
 resolves a key to name, address, OpenStreetMap link, `point` (a pin, not an area) and a schema.org `Place`; an unknown
 key fails the build. Used by `termine/events.html`, `konzerte/concert.html` and the footer.
 
+### Club contact data
+Address, e-mail, rehearsal, Instagram and newsletter live once in `data/verein.yaml`. Used by the footer, the newsletter
+popup and the contact page (shortcode `kontakt`); the rehearsal venue is a key of `data/locations.json`.
+
 ### Upcoming Termine
 An event counts as upcoming until `termine.cutoffDays` (site param) after it is over. `termine/events.html` computes
 `until` once (the end, or the day after an end without time). The rule runs twice by necessity: at build time in

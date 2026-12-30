@@ -4,7 +4,8 @@ description: Eine Übersicht über Termine von Auftritten und Anlässen des Musi
 keywords: [Termine, Events, Daten, Auftritte, Konzerte, Anlässe, Terminplan, Terminkalender, Kalender]
 menu:
   main:
-    parent: aktuelles
+    name: Nächste Termine
+    parent: termine
     weight: 100
 ---
 

@@ -35,9 +35,9 @@ enableGitInfo: true
 
 menu:
   main:
-    - identifier: aktuelles
-      name: Aktuelles
-      title: Aktuelles
+    - identifier: termine
+      name: Termine
+      title: Termine
       weight: 100
       url: #
     - identifier: der-verein

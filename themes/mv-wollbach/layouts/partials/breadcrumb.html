@@ -1,7 +1,10 @@
 {{- $current := . -}}
 {{- $trail := slice -}}
 {{- range .Ancestors.Reverse -}}
-  {{- $trail = $trail | append . -}}
+  {{- /* A group without its own page is left out when it is named like the page itself (Termine). */ -}}
+  {{- if or .Permalink (ne .Title $current.Title) -}}
+    {{- $trail = $trail | append . -}}
+  {{- end -}}
 {{- end -}}
 {{- if and (not .IsHome) (or (not $trail) (not (index $trail 0).IsHome)) -}}
   {{- $trail = slice .Site.Home | append $trail -}}
