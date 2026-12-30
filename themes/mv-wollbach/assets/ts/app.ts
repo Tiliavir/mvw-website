@@ -2,7 +2,6 @@ class App {
   public static initialize(): void {
     App.registerScroll();
     App.fixAnchors();
-    App.registerPopUp();
     App.registerThemeSwitch();
   }
 
@@ -51,42 +50,6 @@ class App {
     });
 
     themeSwitch.hidden = false;
-  }
-
-  private static registerPopUp(): void {
-    if (localStorage.getItem("mvw-popup") === "dont-show" || sessionStorage.getItem("mvw-popup") === "dont-show") {
-      return;
-    }
-
-    const popup = document.querySelector<HTMLElement>(".mail-popup");
-    if (!popup) {
-      return;
-    }
-
-    const onScroll = () => {
-      if (window.scrollY > 200) {
-        popup.classList.add("visible");
-      }
-    };
-    window.addEventListener("scroll", onScroll);
-    window.addEventListener("load", onScroll);
-    window.addEventListener("resize", onScroll);
-
-    const closeBtn = popup.querySelector<HTMLElement>(".close");
-    if (closeBtn) {
-      closeBtn.addEventListener("click", () => {
-        sessionStorage.setItem("mvw-popup", "dont-show");
-        popup.remove();
-      });
-    }
-
-    const dontShowBtn = popup.querySelector<HTMLElement>(".dont-show");
-    if (dontShowBtn) {
-      dontShowBtn.addEventListener("click", () => {
-        localStorage.setItem("mvw-popup", "dont-show");
-        popup.remove();
-      });
-    }
   }
 }
 

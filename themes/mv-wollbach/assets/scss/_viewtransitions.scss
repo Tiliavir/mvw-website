@@ -53,26 +53,6 @@
   .image-container {
     view-transition-name: var(--image-name);
   }
-
-  // Mail popup - special entrance
-  .mail-popup.visible {
-    view-transition-name: mail-popup;
-  }
-
-  ::view-transition-new(mail-popup) {
-    animation: popup-entrance 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-  }
-
-  @keyframes popup-entrance {
-    from {
-      opacity: 0;
-      transform: scale(0.8);
-    }
-    to {
-      opacity: 1;
-      transform: scale(1);
-    }
-  }
 }
 
 // Mobile optimizations - faster transitions on smaller screens
