@@ -30,6 +30,10 @@ $brand-fill: var(--color-nav-text-strong);
   }
 }
 
+.navigation-search {
+  color: $brand-fill;
+}
+
 .inverse {
   &.navigation {
     background-color: color-mix(in srgb, var(--color-bg) 97%, transparent);
@@ -42,75 +46,16 @@ $brand-fill: var(--color-nav-text-strong);
     fill: var(--color-text);
   }
 
+  .navigation-search {
+    color: var(--color-text);
+  }
+
   .navigation-menu {
     background-color: color-mix(in srgb, var(--color-bg) 97%, transparent);
     color: var(--color-text);
   }
 }
 
-// MOBILE
-@include breakpoint.breakpoint(0, global-variables.$mobile-max-width) {
-  .navigation-menu,
-  .dropdown {
-    & > ul {
-      & > li {
-        color: $color;
-
-        &:hover,
-        &:focus {
-          color: $color-hover-and-focus;
-          background-color: color-mix(in srgb, var(--color-nav-text-strong) 6%, transparent);
-        }
-
-        &.active {
-          color: $color-active;
-          background-color: color-mix(in srgb, var(--color-accent) 20%, transparent);
-
-          & > a {
-            color: var(--color-accent);
-          }
-        }
-      }
-    }
-  }
-
-  .navigation-menu {
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
-    background-color: color-mix(in srgb, var(--color-nav-bg) 97%, transparent);
-  }
-
-  .inverse {
-    .navigation-menu,
-    .dropdown {
-      & > ul {
-        & > li {
-          color: var(--color-text-muted);
-
-          &:hover,
-          &:focus {
-            color: var(--color-accent);
-            background-color: var(--color-accent-subtle);
-          }
-
-          &.active {
-            color: var(--color-accent);
-            background-color: var(--color-accent-subtle);
-          }
-        }
-      }
-    }
-
-    &.navigation {
-      background-color: color-mix(in srgb, var(--color-bg) 97%, transparent);
-    }
-
-    .navigation-menu {
-      background-color: color-mix(in srgb, var(--color-bg) 97%, transparent);
-    }
-  }
-}
-
-// DESKTOP
 @include breakpoint.breakpoint(global-variables.$mobile-max-width) {
   .navigation-menu {
     & > ul {
