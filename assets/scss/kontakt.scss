@@ -1,0 +1,60 @@
+.kontakt-mail {
+  margin: var(--space-5) 0 var(--space-6);
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-height: 48px;
+    padding: 0 var(--space-5);
+    border: 1px solid color-mix(in srgb, var(--color-accent) 45%, transparent);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-nav-bg);
+    color: var(--color-nav-text-strong);
+    font-size: var(--font-size-md);
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+
+    &:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-1px);
+    }
+  }
+
+  svg {
+    flex: none;
+    fill: none;
+    stroke: var(--color-accent-light);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+.kontakt-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: var(--space-4);
+
+  section {
+    padding: var(--space-4) var(--space-5) var(--space-5);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background-color: var(--color-surface);
+  }
+
+  h2 {
+    margin: 0 0 var(--space-2);
+    font-size: var(--font-size-lg);
+  }
+
+  address,
+  p {
+    margin: 0;
+    font-style: normal;
+    line-height: 1.7;
+    hyphens: manual;
+  }
+}

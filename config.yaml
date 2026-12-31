@@ -35,26 +35,38 @@ enableGitInfo: true
 
 menu:
   main:
-    - identifier: aktuelles
-      name: Aktuelles
-      title: Aktuelles
+    - identifier: termine
+      name: Termine
+      title: Termine
       weight: 100
       url: #
+      params:
+        short: Termine
+        icon: calendar
     - identifier: der-verein
       name: Der Verein
       title: Der Verein
       weight: 200
       url: #
+      params:
+        short: Verein
+        icon: people
     - identifier: das-orchester
       name: Das Orchester
       title: Das Orchester
       weight: 300
       url: #
+      params:
+        short: Orchester
+        icon: note
     - identifier: jugendarbeit
       name: Jugendarbeit
       title: Jugendarbeit
       weight: 400
       url: #
+      params:
+        short: Jugend
+        icon: graduation
 
 sitemap:
   changefreq: monthly

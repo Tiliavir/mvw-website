@@ -1,13 +1,14 @@
 <nav class="navigation">
-  <input id="navigation-checkbox" class="navigation-checkbox" type="checkbox"/>
   <div class="navigation-header">
     <a class="navbar-brand" href="/">
       {{- partial "logo.svg" -}}
     </a>
-    <label class="navigation-hamburger" for="navigation-checkbox">
-      <span class="navigation-hamburger-icon"></span>
-      <span class="navigation-hamburger-text">Menü</span>
-    </label>
+    {{- with site.GetPage "/suche" }}
+    <a class="navigation-search" href="{{ .RelPermalink }}">
+      {{ partial "icons/search.svg" . }}
+      <span class="visually-hidden">Suche</span>
+    </a>
+    {{- end }}
   </div>
   <div class="navigation-menu">
     <ul>

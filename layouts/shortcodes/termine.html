@@ -3,10 +3,13 @@
 {{- $feed := resources.FromString "aktuelles/termine/termine.ics" (partial "termine/calendar.html" $events) -}}
 
 <p class="subscribe">
-  Alle Termine im eigenen Kalender:
-  <a href="{{ replaceRE `^https?://` `webcal://` $feed.Permalink | safeURL }}">abonnieren</a>
-  oder
-  <a href="{{ $feed.RelPermalink }}" download>herunterladen</a>.
+  Damit Sie keinen Auftritt verpassen: Übernehmen Sie unsere Termine in Ihren Kalender, als
+  <a href="{{ replaceRE `^https?://` `webcal://` $feed.Permalink | safeURL }}">Abo</a>
+  oder als
+  <a href="{{ $feed.RelPermalink }}" download>Download</a>.
+  Oder abonnieren Sie unseren
+  <a href="{{ hugo.Data.verein.newsletter }}" target="_blank" rel="noopener">Newsletter</a>,
+  dann halten wir Sie per E-Mail auf dem Laufenden.
 </p>
 
 {{- $years := slice -}}

@@ -1,0 +1,40 @@
+{{- /* Contact page: e-mail button and cards with address, rehearsal, Instagram and newsletter from data/verein.yaml. */ -}}
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/kontakt.scss")) -}}
+{{- $verein := hugo.Data.verein -}}
+<p class="kontakt-mail">
+  <a class="unstyled" href="mailto:{{ $verein.email }}">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    {{ $verein.email }}
+  </a>
+</p>
+<div class="kontakt-cards">
+  <section>
+    <h2>Anschrift</h2>
+    <address>
+      {{ $verein.name }}<br/>
+      {{ $verein.street }}<br/>
+      {{ $verein.city }}
+    </address>
+  </section>
+  <section>
+    <h2>Proben</h2>
+    <p>
+      {{ $verein.rehearsal.time }}<br/>
+      {{ with partialCached "location.html" $verein.rehearsal.location $verein.rehearsal.location }}<a href="{{ .map }}" target="_blank" rel="noopener">{{ .name }}</a>{{ end }}
+    </p>
+  </section>
+  <section>
+    <h2>Instagram</h2>
+    <p>
+      Bilder und Neuigkeiten aus dem Verein:<br/>
+      <a href="{{ $verein.instagram.url }}" target="_blank" rel="noopener">{{ $verein.instagram.handle }}</a>
+    </p>
+  </section>
+  <section>
+    <h2>Newsletter</h2>
+    <p>
+      Wir halten Sie per E-Mail über Konzerte und Feste auf dem Laufenden. Der Versand läuft über Mailchimp.<br/>
+      <a href="{{ $verein.newsletter }}" target="_blank" rel="noopener">Newsletter abonnieren</a>
+    </p>
+  </section>
+</div>

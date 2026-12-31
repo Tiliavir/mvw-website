@@ -4,7 +4,7 @@ description: Vergangene Konzerte, Feste und sonstige Anlässe des Musikvereins W
 keywords: [Rückblick, Berichte, Zusammenfassungen, Vergangene Events, Nachrichten, Presse, Presseberichte, Zeitungsartikel, Presseschau, Pressespiegel]
 menu:
   main:
-    parent: aktuelles
+    parent: termine
     weight: 200
 ---
 

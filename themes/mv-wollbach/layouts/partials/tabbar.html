@@ -1,0 +1,32 @@
+{{- /* Main menu on small screens: a bar at the bottom, submenus as popover sheets (no JavaScript). Top-level entries need the menu params "icon" (partials/icons/*.svg) and "short" (label that fits the bar). */ -}}
+{{- $page := . -}}
+<nav class="tabbar" aria-label="Hauptmenü">
+  {{- range site.Menus.main }}
+  {{- if or (not .Params.icon) (not .Params.short) -}}
+    {{- errorf "main menu entry %q needs the params icon and short (tabbar.html)" .Name -}}
+  {{- end -}}
+  {{- $current := or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .) }}
+  {{- if .HasChildren }}
+  {{- $id := printf "tabbar-%s" .Identifier }}
+  <button type="button" class="tabbar-item{{ if $current }} active{{ end }}" popovertarget="{{ $id }}">
+    {{ partial (printf "icons/%s.svg" .Params.icon) . }}
+    <span>{{ .Params.short }}</span>
+  </button>
+  <div id="{{ $id }}" class="tabbar-sheet" popover>
+    <p id="{{ $id }}-title" class="tabbar-title">{{ .Name }}</p>
+    <ul aria-labelledby="{{ $id }}-title">
+      {{- range .Children }}
+      <li>
+        <a href="{{ .URL }}"{{ if $page.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}{{ partial "icons/chevron.svg" . }}</a>
+      </li>
+      {{- end }}
+    </ul>
+  </div>
+  {{- else }}
+  <a class="tabbar-item{{ if $current }} active{{ end }}" href="{{ .URL }}"{{ if $current }} aria-current="page"{{ end }}>
+    {{ partial (printf "icons/%s.svg" .Params.icon) . }}
+    <span>{{ .Params.short }}</span>
+  </a>
+  {{- end }}
+  {{- end }}
+</nav>
