@@ -5,6 +5,9 @@ keywords: [Kontakt, E-Mail, Anschrift, Adresse, Proben, Instagram, Newsletter]
 menu:
   main:
     weight: 500
+    params:
+      short: Kontakt
+      icon: mail
   footer: {}
 ---
 

@@ -5,6 +5,7 @@
 {{- partial "header.html" . -}}
 <body itemscope itemtype="http://schema.org/{{- .Page.Params.schemaorg | default "WebPage" -}}">
 {{- partial "navigation.html" . -}}
+{{- partial "tabbar.html" . -}}
 <main class="content" itemprop="mainContentOfPage">
   {{- block "main" . }}{{ .Content }}{{ end -}}
 </main>

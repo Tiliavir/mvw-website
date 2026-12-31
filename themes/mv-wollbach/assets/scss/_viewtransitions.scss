@@ -26,6 +26,10 @@
     animation-timing-function: ease;
   }
 
+  .tabbar {
+    view-transition-name: tabbar;
+  }
+
   // Breadcrumb navigation
   .breadcrumb {
     view-transition-name: breadcrumb;

@@ -256,6 +256,11 @@ Termine (`location`) and Konzerte (`location`, `dates` next to it) reference a v
 resolves a key to name, address, OpenStreetMap link, `point` (a pin, not an area) and a schema.org `Place`; an unknown
 key fails the build. Used by `termine/events.html`, `konzerte/concert.html` and the footer.
 
+### Main menu
+One menu (`main` in `config.yaml` and front matter), two renderings: `partials/navigation.html` (dropdowns in the header,
+from 768px) and `partials/tabbar.html` (bar at the bottom, below 768px). Top-level entries carry the params `short` (label that
+fits the bar) and `icon` (a file in `partials/icons/`); without them the build fails. The sheets use the Popover API and CSS only.
+
 ### Club contact data
 Address, e-mail, rehearsal, Instagram and newsletter live once in `data/verein.yaml`. Used by the footer, the
 newsletter hint above the Termine and the contact page (shortcode `kontakt`); the rehearsal venue is a key of `data/locations.json`.
