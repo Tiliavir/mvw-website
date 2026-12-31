@@ -4,7 +4,10 @@
       {{- partial "logo.svg" -}}
     </a>
     {{- with site.GetPage "/suche" }}
-    <a class="navigation-search" href="{{ .RelPermalink }}" aria-label="Suche">{{ partial "icons/search.svg" . }}</a>
+    <a class="navigation-search" href="{{ .RelPermalink }}">
+      {{ partial "icons/search.svg" . }}
+      <span class="visually-hidden">Suche</span>
+    </a>
     {{- end }}
   </div>
   <div class="navigation-menu">
