@@ -309,6 +309,15 @@ of `Tiliavir/public-feedback`.
 
 ---
 
+## Protected files
+
+`/intern/` on the server holds password-protected PDFs (HTTP basic auth), linked from `/der-verein/satzungsaenderung/`.
+The folder exists only on the server: PDFs, `.htaccess` and `.htpasswd` are uploaded by hand and never committed
+(public repo, and `release-diff` archives the build). This site must not publish anything under `/intern/`.
+Upload the protection first and the PDFs last; `.htpasswd` belongs outside the web root.
+
+---
+
 ## Editor Configuration
 
 The project uses:
