@@ -6,14 +6,17 @@ menu:
   main:
     parent: der-verein
     weight: 500
+protectedFiles:
+  - title: Entwurf der neuen Satzung
+    file: satzung-entwurf.pdf
+  - title: Übersicht der Änderungen
+    file: satzung-aenderungen.pdf
 ---
 
 In der kommenden Generalversammlung soll die Satzung des Musikvereins geändert
 werden. Hier finden unsere aktiven Musikerinnen und Musiker vorab die
-Unterlagen dazu:
+Unterlagen dazu.
 
-- <a href="/intern/satzung-entwurf.pdf" target="_blank">Entwurf der neuen Satzung (PDF)</a>
-- <a href="/intern/satzung-aenderungen.pdf" target="_blank">Übersicht der Änderungen (PDF)</a>
-
-Die Dokumente sind passwortgeschützt. Die Zugangsdaten gibt es bei der
-[Vorstandschaft]({{< ref "der-verein/vorstand" >}}).
+{{< protected-files >}}
+Beim Öffnen fragt der Browser nach Benutzername und Passwort. Beides gibt es bei der [Vorstandschaft]({{< ref "der-verein/vorstand" >}}).
+{{< /protected-files >}}

@@ -1,0 +1,20 @@
+{{- /* Links to the password-protected PDFs on the server (/intern/, see AGENTS.md), listed as protectedFiles (title, file) in the page's front matter. The inner text says where the password comes from. */ -}}
+{{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/protected-files.scss")) -}}
+{{- $files := .Page.Params.protectedFiles -}}
+{{- if not $files -}}
+  {{- errorf "protected-files: protectedFiles missing in front matter | %s" .Position -}}
+{{- end -}}
+<section class="protected-files">
+  <div class="protected-files-notice">
+    <span class="protected-files-lock">{{ partial "icons/lock.svg" . }}</span>
+    <div>
+      <h2>Ab hier nur mit Passwort</h2>
+      <p>{{ .Inner | .Page.RenderString }}</p>
+    </div>
+  </div>
+  <ul>
+    {{- range $files }}
+    <li><a class="unstyled" href="/intern/{{ .file }}" target="_blank">{{ partial "icons/lock.svg" . }}<span>{{ .title }}</span><small>PDF</small></a></li>
+    {{- end }}
+  </ul>
+</section>
