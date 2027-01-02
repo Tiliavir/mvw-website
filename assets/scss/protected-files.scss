@@ -1,11 +1,14 @@
 .protected-files {
+  --protected-files-lock: 64px;
+
+  position: relative;
+  box-sizing: border-box;
   max-width: 640px;
-  margin: var(--space-6) 0;
-  overflow: hidden;
-  border: 1px solid var(--color-border);
+  margin: var(--space-8) 0 var(--space-6);
+  padding: var(--space-7) var(--space-5) var(--space-3);
+  border: 2px dashed var(--color-accent);
   border-radius: var(--radius-xl);
-  background-color: var(--color-surface);
-  box-shadow: var(--shadow-sm);
+  background-color: var(--color-accent-subtle);
 
   h2 {
     margin: 0 0 var(--space-1);
@@ -17,6 +20,29 @@
     font-size: var(--font-size-sm);
   }
 
+  .protected-files-notice {
+    margin-bottom: var(--space-3);
+    text-align: center;
+  }
+
+  .protected-files-lock {
+    position: absolute;
+    top: calc(var(--protected-files-lock) / -2 - 1px);
+    left: calc(50% - var(--protected-files-lock) / 2);
+    display: grid;
+    place-items: center;
+    width: var(--protected-files-lock);
+    height: var(--protected-files-lock);
+    border-radius: 50%;
+    background-color: var(--color-nav-bg);
+    color: var(--color-accent-light);
+
+    svg {
+      width: 32px;
+      height: 32px;
+    }
+  }
+
   ul {
     margin: 0;
     padding: 0;
@@ -25,20 +51,24 @@
 
   li {
     margin: 0;
-  }
 
-  .protected-files-notice,
-  li a {
-    display: flex;
-    align-items: center;
-    gap: var(--space-4);
-  }
+    + li {
+      border-top: 1px solid color-mix(in srgb, var(--color-accent) 35%, transparent);
+    }
 
-  li a {
-    min-height: 56px;
-    color: var(--color-accent-text);
-    font-weight: 700;
-    text-decoration: none;
+    a {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      min-height: 56px;
+      color: var(--color-accent-text);
+      font-weight: 700;
+      text-decoration: none;
+
+      &:hover span {
+        text-decoration: underline;
+      }
+    }
 
     svg {
       flex: none;
@@ -49,44 +79,6 @@
       margin-left: auto;
       color: var(--color-text-muted);
       font-weight: 400;
-    }
-
-    &:hover span {
-      text-decoration: underline;
-    }
-  }
-
-  .protected-files-notice {
-    padding: var(--space-5);
-    background-color: var(--color-nav-bg);
-    color: var(--color-nav-text-strong);
-
-    h2,
-    a {
-      color: inherit;
-    }
-
-    a {
-      text-decoration: underline;
-    }
-  }
-
-  .protected-files-lock {
-    flex: none;
-    color: var(--color-accent-light);
-
-    svg {
-      display: block;
-      width: 44px;
-      height: 44px;
-    }
-  }
-
-  li {
-    padding: 0 var(--space-5);
-
-    + li {
-      border-top: 1px solid var(--color-border);
     }
   }
 }
