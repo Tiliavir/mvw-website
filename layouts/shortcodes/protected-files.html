@@ -1,4 +1,4 @@
-{{- /* Links to the password-protected PDFs on the server (/intern/, see AGENTS.md), listed as protectedFiles (title, file) in the page's front matter. The inner text says where the password comes from. */ -}}
+{{- /* Links to the password-protected PDFs on the server (/intern/, see AGENTS.md), listed as protectedFiles (title, file) in the page's front matter. The inner text is the notice below the heading. */ -}}
 {{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/protected-files.scss")) -}}
 {{- $files := .Page.Params.protectedFiles -}}
 {{- if not $files -}}

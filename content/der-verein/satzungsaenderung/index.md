@@ -18,5 +18,5 @@ werden. Hier finden unsere aktiven Musikerinnen und Musiker vorab die
 Unterlagen dazu.
 
 {{< protected-files >}}
-Beim Öffnen fragt der Browser nach Benutzername und Passwort. Beides gibt es bei der [Vorstandschaft]({{< ref "der-verein/vorstand" >}}).
+Beim Öffnen fragt der Browser nach Benutzername und Passwort.
 {{< /protected-files >}}
