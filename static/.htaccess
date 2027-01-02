@@ -8,6 +8,10 @@ RewriteRule .* - [F]
 RewriteCond %{HTTP_HOST} !^www\.
 RewriteRule ^(.*)$ https://www.%{HTTP_HOST}/$1 [R=301,L]
 
+# Former address of the feedback endpoint, still used by Wollbach info and Feschtkässle.
+# Internal rewrite, a redirect would lose the POST data.
+RewriteRule ^feedback\.php$ feedback/feedback.php [L]
+
 # CharSet
 AddDefaultCharset UTF-8
 DefaultLanguage de-DE
