@@ -1,6 +1,6 @@
-{{- /* Posts to the shared feedback endpoint of Tiliavir/public-feedback, uploaded by hand as /feedback.php. */ -}}
+{{- /* Posts to the shared feedback endpoint of Tiliavir/public-feedback, uploaded by hand as /feedback/feedback.php. */ -}}
 {{- partial "require-assets.html" (dict "page" .Page "css" (slice "scss/feedback.scss")) -}}
-<form class="feedback" method="post" action="{{ "feedback.php" | absURL }}">
+<form class="feedback" method="post" action="{{ "feedback/feedback.php" | absURL }}">
   <input type="hidden" name="source" value="mv-wollbach.de"/>
   {{- range site.Data.feedback.questions }}
   {{- $id := printf "fb-%s" .id }}

@@ -21,7 +21,7 @@ Blasorchester aus Wollbach (Kandern, Baden-Württemberg) unter der Leitung von O
 ## Seiten
 
 {{ range where site.RegularPages "Section" "ne" "blog" -}}
-{{- if not (in (slice "401" "404") .File.ContentBaseName) -}}
+{{- if not (or .Params.noindex (in (slice "401" "404") .File.ContentBaseName)) -}}
 - [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
 {{ end -}}
 {{- end }}
