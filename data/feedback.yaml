@@ -6,18 +6,25 @@ questions:
     options:
       - value: termine
         label: Termine
+        icon: calendar
       - value: konzerte
         label: Konzerte und Veranstaltungen
+        icon: note
       - value: mitmachen
         label: Proben, Mitspielen, Mitglied werden
+        icon: person-add
       - value: jugend
         label: Ausbildung und Jugend
+        icon: graduation
       - value: rueckblick
         label: Rückblicke und Fotos
+        icon: image
       - value: kontakt
         label: Kontakt
+        icon: mail
       - value: anderes
         label: Etwas anderes
+        icon: chat
   - id: gefunden
     question: Haben Sie es gefunden?
     type: choice
@@ -25,10 +32,15 @@ questions:
     options:
       - value: schnell
         label: Ja, schnell
+        icon: face-happy
       - value: umstaendlich
         label: Ja, aber umständlich
+        icon: face-neutral
+        followUp: true
       - value: nein
         label: Nein
+        icon: face-sad
+        followUp: true
   - id: umstaendlich
     question: Was war dabei umständlich oder hat gefehlt?
     type: text
@@ -39,22 +51,29 @@ questions:
     options:
       - value: handy
         label: Handy
+        icon: phone
       - value: computer
         label: Computer
+        icon: computer
       - value: tablet
         label: Tablet
+        icon: tablet
   - id: bezug
     question: Wie sind Sie mit dem Verein verbunden?
     type: choice
     options:
       - value: mitglied
         label: Mitglied oder Musiker/in
+        icon: note
       - value: besucher
         label: Ich besuche Konzerte und Feste
+        icon: ticket
       - value: interessiert
         label: Ich interessiere mich für den Verein
+        icon: heart
       - value: anderes
         label: Anders
+        icon: chat
   - id: stoert
     question: Was stört Sie an unserer Seite?
     type: text
