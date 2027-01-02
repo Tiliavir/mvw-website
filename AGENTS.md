@@ -287,7 +287,7 @@ npm install <package>
 
 ## Feedback
 
-Visitors answer guided questions on `/feedback/` (footer link, no popup). The plain HTML form
+Visitors answer guided questions on `/feedback/` (linked in the footer and on the contact page, no popup). The plain HTML form
 (no JavaScript) posts to `/feedback.php`, the shared feedback endpoint of the private repo
 `Tiliavir/public-feedback` (one PHP script for all of Markus's sites and apps). It files an
 issue there labelled `feedback`, `ungeprüft` and `mv-wollbach.de` and redirects to
