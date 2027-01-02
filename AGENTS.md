@@ -296,7 +296,8 @@ of `Tiliavir/public-feedback`.
 
 - **Questions**: `data/feedback.yaml`. The shortcode `feedback-form` renders them and sends
   `source=mv-wollbach.de`, the question texts (`questions[<id>]`) and the answers
-  (`answers[<id>]`, option labels for choices); `required` is checked in the browser.
+  (`answers[<id>]`, option labels for choices); `required` is checked in the browser. Each option
+  has an `icon`; options with `followUp` reveal the question after theirs (CSS only).
 - **PHP access**: `static/.htaccess` denies PHP by default; `feedback.php` is the only
   exception. `/feedback.php`, its former address, is rewritten to it for the other sources.
   This site must not publish a `feedback.php` itself, or the deploy would
